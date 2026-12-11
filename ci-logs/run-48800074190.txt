@@ -1,258 +1,258 @@
-== Fri Dec 11 16:42:21 UTC 2026 run=48800074190 sha=c395757f1f5904d0c08a2eaf5215de41305b4aa0
+== Fri Dec 11 16:44:23 UTC 2026 run=48800074190 sha=c395757f1f5904d0c08a2eaf5215de41305b4aa0
                total        used        free      shared  buff/cache   available
-Mem:           15988        6689         941          31        8358        8921
+Mem:           15988        6574         660          31        8754        9036
 Swap:          28671         180       28491
-/dev/root       146G  118G   28G  81% /
+/dev/root       146G  118G   28G  82% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 64% 19252/29876] //bootable/recovery/aeraui:libaeraui clang++ features/files/file_manager.cpp (priority: 12)
-[ 64% 19253/29876] //bootable/recovery/aeraui:libaeraui clang++ features/fonts/fontsource_download.cpp (priority: 12)
-[ 64% 19254/29876] //bootable/recovery/aeraui:libaeraui clang++ features/fonts/font_library.cpp (priority: 12)
-[ 64% 19255/29876] //bootable/recovery/aeraui:libaeraui clang++ features/media/session.cpp (priority: 12)
-[ 64% 19256/29876] //bootable/recovery/aeraui:libaeraui clang++ features/media/launcher.cpp (priority: 12)
-[ 64% 19257/29876] //bootable/recovery/aeraui:libaeraui clang++ features/plugin_api/launcher.cpp (priority: 12)
-[ 64% 19258/29876] //bootable/recovery/aeraui:libaeraui clang++ features/nas/smb_browser.cpp (priority: 12)
-[ 64% 19259/29876] //bootable/recovery/aeraui:libaeraui clang++ features/plugin_api/activity.cpp (priority: 12)
-[ 64% 19260/29876] //bootable/recovery/aeraui:libaeraui clang++ features/plugin_api/session.cpp (priority: 12)
-[ 64% 19261/29876] //bootable/recovery/aeraui:libaeraui clang++ features/plugins/console_commands.cpp (priority: 12)
-[ 64% 19262/29876] //bootable/recovery/aeraui:libaeraui clang++ features/plugins/plugin_manager.cpp (priority: 12)
-[ 64% 19263/29876] //bootable/recovery/aeraui:libaeraui clang++ features/plugins/store_metadata.cpp (priority: 12)
-[ 64% 19264/29876] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_inspector.cpp (priority: 12)
-bootable/recovery/aeraui/features/update/payload_inspector.cpp:124:28: warning: 'MOVE' is deprecated [-Wdeprecated-declarations]
-  124 |     case InstallOperation::MOVE: return "move";
-      |                            ^
-out/soong/.intermediates/system/update_engine/update_metadata-protos/android_arm64_armv8-a_static/gen/proto/update_engine/update_metadata.pb.h:934:3: note: 'MOVE' has been explicitly marked deprecated here
-  934 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type MOVE =
-      |   ^
-external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
-  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
-      |                                                  ^
-bootable/recovery/aeraui/features/update/payload_inspector.cpp:125:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
-  125 |     case InstallOperation::BSDIFF: return "bsdiff";
-      |                            ^
-out/soong/.intermediates/system/update_engine/update_metadata-protos/android_arm64_armv8-a_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
-  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
-      |   ^
-external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
-  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
-      |                                                  ^
-2 warnings generated.
-[ 64% 19265/29876] //bootable/recovery/aeraui:libaeraui clang++ features/update/image_zip.cpp (priority: 12)
-[ 64% 19266/29876] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_arb.cpp (priority: 12)
-[ 64% 19267/29876] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_extract.cpp (priority: 12)
-[ 64% 19268/29876] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_targets.cpp (priority: 12)
-[ 64% 19269/29876] //bootable/recovery/aeraui:libaeraui clang++ features/recorder/service.cpp (priority: 12)
-[ 64% 19270/29876] //bootable/recovery/aeraui:libaeraui clang++ features/retroarch/launcher.cpp (priority: 12)
-[ 64% 19271/29876] //bootable/recovery/aeraui:libaeraui clang++ features/retroarch/session.cpp (priority: 12)
-[ 64% 19272/29876] //bootable/recovery/aeraui:libaeraui clang++ features/streams/launcher.cpp (priority: 12)
-[ 64% 19273/29876] //bootable/recovery/aeraui:libaeraui clang++ features/root/root_manager.cpp (priority: 12)
-[ 64% 19274/29876] //bootable/recovery/aeraui:libaeraui clang++ features/streams/query.cpp (priority: 12)
-[ 64% 19275/29876] //bootable/recovery/aeraui:libaeraui clang++ features/streams/session.cpp (priority: 12)
-[ 64% 19276/29876] //bootable/recovery/aeraui:libaeraui clang++ features/telegram/launcher.cpp (priority: 12)
-[ 64% 19277/29876] //bootable/recovery/aeraui:libaeraui clang++ features/update/update_manager.cpp (priority: 12)
-[ 64% 19278/29876] //bootable/recovery/aeraui:libaeraui clang++ localization/catalog/catalog_generated.cpp (priority: 12)
-[ 64% 19279/29876] //bootable/recovery/aeraui:libaeraui clang++ localization/catalog/catalog.cpp (priority: 12)
-[ 64% 19280/29876] //bootable/recovery/aeraui:libaeraui clang++ localization/i18n.cpp (priority: 12)
-[ 64% 19281/29876] //bootable/recovery/aeraui:libaeraui clang++ localization/fonts/aera_fallback.cpp (priority: 12)
-[ 64% 19282/29876] //bootable/recovery/aeraui:libaeraui clang++ platform/unencrypted_users.cpp (priority: 12)
-[ 64% 19283/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/about_scene.cpp (priority: 12)
-[ 64% 19284/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/artillery_scene.cpp (priority: 12)
-[ 64% 19285/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/boot_scene.cpp (priority: 12)
-[ 64% 19286/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/browser_scene.cpp (priority: 12)
-[ 64% 19287/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/appvault_scene.cpp (priority: 12)
-[ 64% 19288/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/decrypt_scene.cpp (priority: 12)
-[ 64% 19289/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/developer_scene.cpp (priority: 12)
-[ 64% 19290/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/android_adb_rescue_scene.cpp (priority: 12)
-[ 64% 19291/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/doom_scene.cpp (priority: 12)
-[ 64% 19292/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/fastboot_scene.cpp (priority: 12)
-[ 64% 19293/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/gallery_scene.cpp (priority: 12)
-[ 64% 19294/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/font_browser.cpp (priority: 12)
-[ 64% 19295/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/generic_plugin_scene.cpp (priority: 12)
-[ 64% 19296/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/launcher_scene.cpp (priority: 12)
-[ 64% 19297/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/lock_scene.cpp (priority: 12)
-[ 64% 19298/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/media_scene.cpp (priority: 12)
-[ 64% 19299/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/home_scene.cpp (priority: 12)
-[ 64% 19300/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/nas_scene.cpp (priority: 12)
-[ 64% 19301/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/operation_scene.cpp (priority: 12)
-[ 64% 19302/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/plugin_scene.cpp (priority: 12)
-[ 64% 19303/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/package_review.cpp (priority: 12)
-[ 64% 19304/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/reboot_scene.cpp (priority: 12)
-[ 64% 19305/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/recorder_scene.cpp (priority: 12)
-[ 64% 19306/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/retroarch_scene.cpp (priority: 12)
-[ 64% 19307/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/root_manager_scene.cpp (priority: 12)
-[ 64% 19308/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/sideload_scene.cpp (priority: 12)
-[ 64% 19309/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/streams_scene.cpp (priority: 12)
-[ 64% 19310/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/terminal_scene.cpp (priority: 12)
-[ 64% 19311/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/telegram_scene.cpp (priority: 12)
-[ 64% 19312/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/update_scene.cpp (priority: 12)
-[ 64% 19313/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/wifi_scene.cpp (priority: 12)
-[ 64% 19314/29876] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy clang++ android_runtime_lazy.cpp (priority: 12)
-[ 64% 19315/29876] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy clang++ android_runtime_lazy.cpp [arm] (priority: 12)
-[ 64% 19316/29876] //frameworks/base/libs/androidfw:libandroidfw strip libandroidfw.so (priority: 12)
-[ 64% 19317/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ApkAssets.cpp [arm] (priority: 12)
-[ 64% 19318/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ApkParsing.cpp [arm] (priority: 12)
-[ 64% 19319/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ Asset.cpp [arm] (priority: 12)
-[ 64% 19320/29876] //bootable/recovery/aeraui:libaeraui clang++ scenes/tool_scene.cpp (priority: 12)
-[ 64% 19321/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetDir.cpp [arm] (priority: 12)
-[ 64% 19322/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetManager.cpp [arm] (priority: 12)
-[ 64% 19323/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetsProvider.cpp [arm] (priority: 12)
-[ 64% 19324/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ AttributeResolution.cpp [arm] (priority: 12)
-In file included from frameworks/base/libs/androidfw/AttributeResolution.cpp:17:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AttributeResolution.h:20:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
-In file included from frameworks/native/include/ftl/small_vector.h:20:
-frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-In file included from frameworks/base/libs/androidfw/AttributeResolution.cpp:17:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AttributeResolution.h:20:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
-In file included from frameworks/native/include/ftl/small_vector.h:20:
-frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
-   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
-      |                                      ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
-   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
-      |                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
- 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
-      |                                         ^
-frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
-  285 |   std::variant<Static, Dynamic> vector_;
-      |                                 ^
-frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
-  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
-      |                                        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-2 warnings generated.
-[ 64% 19325/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetManager2.cpp [arm] (priority: 12)
-In file included from frameworks/base/libs/androidfw/AssetManager2.cpp:19:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
-In file included from frameworks/native/include/ftl/small_vector.h:20:
-frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-In file included from frameworks/base/libs/androidfw/AssetManager2.cpp:19:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
-In file included from frameworks/native/include/ftl/small_vector.h:20:
-frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
-   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
-      |                                      ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
-   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
-      |                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
- 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
-      |                                         ^
-frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
-  285 |   std::variant<Static, Dynamic> vector_;
-      |                                 ^
-frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
-  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
-      |                                        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-2 warnings generated.
-[ 64% 19326/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ BigBuffer.cpp [arm] (priority: 12)
-[ 64% 19327/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ BigBufferStream.cpp [arm] (priority: 12)
-[ 64% 19328/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ChunkIterator.cpp [arm] (priority: 12)
-[ 64% 19329/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ConfigDescription.cpp [arm] (priority: 12)
-[ 64% 19330/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ FileStream.cpp [arm] (priority: 12)
-[ 64% 19331/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ Idmap.cpp [arm] (priority: 12)
-[ 64% 19332/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ Locale.cpp [arm] (priority: 12)
-[ 64% 19333/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ LoadedArsc.cpp [arm] (priority: 12)
-In file included from frameworks/base/libs/androidfw/LoadedArsc.cpp:38:
-In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
-In file included from frameworks/native/include/ftl/small_vector.h:20:
-frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-In file included from frameworks/base/libs/androidfw/LoadedArsc.cpp:38:
-In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
-In file included from frameworks/native/include/ftl/small_vector.h:20:
-frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
-  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
-      |        ^
-frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
-   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
-      |                                      ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
-   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
-      |                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
- 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
-      |                                         ^
-frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
-  285 |   std::variant<Static, Dynamic> vector_;
-      |                                 ^
-frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
-  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
-      |                                        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
-  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
-      |                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
-  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-2 warnings generated.
-[ 64% 19334/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ LocaleData.cpp [arm] (priority: 12)
-[ 64% 19335/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ misc.cpp [arm] (priority: 12)
-[ 64% 19336/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ NinePatch.cpp [arm] (priority: 12)
-[ 64% 19337/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ObbFile.cpp [arm] (priority: 12)
+[ 68% 20483/29876] //external/minijail:libminijail_generated clang libsyscalls.c (priority: 12)
+[ 68% 20484/29876] //bootable/recovery/minui:libminui static link libminui.a [arm] (priority: 12)
+[ 68% 20485/29876] //external/minijail:libminijail_generated clang libconstants.c (priority: 12)
+[ 68% 20486/29876] //bootable/recovery/minuitwrp:libminuitwrp strip libminuitwrp.so (priority: 12)
+[ 68% 20487/29876] //bootable/recovery/minuitwrp:libminuitwrp clang++ graphics.cpp [arm] (priority: 12)
+[ 68% 20488/29876] //bootable/recovery/minuitwrp:libminuitwrp clang++ graphics_fbdev.cpp [arm] (priority: 12)
+[ 68% 20489/29876] //bootable/recovery/minuitwrp:libminuitwrp clang++ resources.cpp [arm] (priority: 12)
+[ 68% 20490/29876] //bootable/recovery/minuitwrp:libminuitwrp clang++ graphics_drm.cpp [arm] (priority: 12)
+[ 68% 20491/29876] //bootable/recovery/minuitwrp:libminuitwrp clang++ graphics_utils.cpp [arm] (priority: 12)
+[ 68% 20492/29876] //bootable/recovery/minuitwrp:libminuitwrp clang++ truetype.cpp [arm] (priority: 12)
+[ 68% 20493/29876] //system/core/libmodprobe:libmodprobe static link libmodprobe.a (priority: 12)
+[ 68% 20494/29876] //external/libncurses:libncurses generate toc libncurses.so (priority: 12)
+[ 68% 20495/29876] //external/libncurses:libncurses clang ncurses/base/define_key.c [arm] (priority: 12)
+[ 68% 20496/29876] //external/libncurses:libncurses clang ncurses/base/key_defined.c [arm] (priority: 12)
+[ 68% 20497/29876] //external/libncurses:libncurses clang ncurses/base/keybound.c [arm] (priority: 12)
+[ 68% 20498/29876] //external/libncurses:libncurses clang ncurses/base/keyok.c [arm] (priority: 12)
+[ 68% 20499/29876] //external/libncurses:libncurses clang ncurses/base/legacy_coding.c [arm] (priority: 12)
+[ 68% 20500/29876] //bootable/recovery/minuitwrp:libminuitwrp clang++ events.cpp [arm] (priority: 12)
+[ 68% 20501/29876] //external/libncurses:libncurses clang ncurses/base/lib_addch.c [arm] (priority: 12)
+[ 68% 20502/29876] //external/libncurses:libncurses clang ncurses/base/lib_beep.c [arm] (priority: 12)
+[ 68% 20503/29876] //external/libncurses:libncurses clang ncurses/base/lib_addstr.c [arm] (priority: 12)
+[ 68% 20504/29876] //external/libncurses:libncurses clang ncurses/base/lib_bkgd.c [arm] (priority: 12)
+[ 68% 20505/29876] //external/libncurses:libncurses clang ncurses/base/lib_box.c [arm] (priority: 12)
+[ 68% 20506/29876] //external/libncurses:libncurses clang ncurses/base/lib_chgat.c [arm] (priority: 12)
+[ 68% 20507/29876] //external/libncurses:libncurses clang ncurses/base/lib_clear.c [arm] (priority: 12)
+[ 68% 20508/29876] //external/libncurses:libncurses clang ncurses/base/lib_clearok.c [arm] (priority: 12)
+[ 68% 20509/29876] //external/libncurses:libncurses clang ncurses/base/lib_clrbot.c [arm] (priority: 12)
+[ 68% 20510/29876] //external/libncurses:libncurses clang ncurses/base/lib_clreol.c [arm] (priority: 12)
+[ 68% 20511/29876] //external/libncurses:libncurses clang ncurses/base/lib_colorset.c [arm] (priority: 12)
+[ 68% 20512/29876] //external/libncurses:libncurses clang ncurses/base/lib_color.c [arm] (priority: 12)
+[ 68% 20513/29876] //external/libncurses:libncurses clang ncurses/base/lib_delch.c [arm] (priority: 12)
+[ 68% 20514/29876] //external/libncurses:libncurses clang ncurses/base/lib_delwin.c [arm] (priority: 12)
+[ 68% 20515/29876] //external/libncurses:libncurses clang ncurses/base/lib_dft_fgbg.c [arm] (priority: 12)
+[ 68% 20516/29876] //external/libncurses:libncurses clang ncurses/base/lib_echo.c [arm] (priority: 12)
+[ 68% 20517/29876] //external/libncurses:libncurses clang ncurses/base/lib_endwin.c [arm] (priority: 12)
+[ 68% 20518/29876] //external/libncurses:libncurses clang ncurses/base/lib_erase.c [arm] (priority: 12)
+[ 68% 20519/29876] //external/libncurses:libncurses clang ncurses/base/lib_flash.c [arm] (priority: 12)
+[ 68% 20520/29876] //external/libncurses:libncurses clang ncurses/base/lib_freeall.c [arm] (priority: 12)
+[ 68% 20521/29876] //external/libncurses:libncurses clang ncurses/base/lib_getch.c [arm] (priority: 12)
+[ 68% 20522/29876] //external/libncurses:libncurses clang ncurses/base/lib_getstr.c [arm] (priority: 12)
+[ 68% 20523/29876] //external/libncurses:libncurses clang ncurses/base/lib_hline.c [arm] (priority: 12)
+[ 68% 20524/29876] //external/libncurses:libncurses clang ncurses/base/lib_immedok.c [arm] (priority: 12)
+[ 68% 20525/29876] //external/libncurses:libncurses clang ncurses/base/lib_inchstr.c [arm] (priority: 12)
+[ 68% 20526/29876] //external/libncurses:libncurses clang ncurses/base/lib_initscr.c [arm] (priority: 12)
+[ 68% 20527/29876] //external/libncurses:libncurses clang ncurses/base/lib_insch.c [arm] (priority: 12)
+[ 68% 20528/29876] //external/libncurses:libncurses clang ncurses/base/lib_insdel.c [arm] (priority: 12)
+[ 68% 20529/29876] //external/libncurses:libncurses clang ncurses/base/lib_insnstr.c [arm] (priority: 12)
+[ 68% 20530/29876] //external/libncurses:libncurses clang ncurses/base/lib_instr.c [arm] (priority: 12)
+[ 68% 20531/29876] //external/libncurses:libncurses clang ncurses/base/lib_isendwin.c [arm] (priority: 12)
+[ 68% 20532/29876] //external/libncurses:libncurses clang ncurses/base/lib_leaveok.c [arm] (priority: 12)
+[ 68% 20533/29876] //external/libncurses:libncurses clang ncurses/base/lib_move.c [arm] (priority: 12)
+[ 68% 20534/29876] //external/libncurses:libncurses clang ncurses/base/lib_mouse.c [arm] (priority: 12)
+[ 68% 20535/29876] //external/libncurses:libncurses clang ncurses/base/lib_mvwin.c [arm] (priority: 12)
+[ 68% 20536/29876] //external/libncurses:libncurses clang ncurses/base/lib_newterm.c [arm] (priority: 12)
+[ 68% 20537/29876] //external/libncurses:libncurses clang ncurses/base/lib_newwin.c [arm] (priority: 12)
+[ 68% 20538/29876] //external/libncurses:libncurses clang ncurses/base/lib_nl.c [arm] (priority: 12)
+[ 68% 20539/29876] //external/libncurses:libncurses clang ncurses/base/lib_overlay.c [arm] (priority: 12)
+[ 68% 20540/29876] //external/libncurses:libncurses clang ncurses/base/lib_pad.c [arm] (priority: 12)
+[ 68% 20541/29876] //external/libncurses:libncurses clang ncurses/base/lib_printw.c [arm] (priority: 12)
+[ 68% 20542/29876] //external/libncurses:libncurses clang ncurses/base/lib_redrawln.c [arm] (priority: 12)
+[ 68% 20543/29876] //external/libncurses:libncurses clang ncurses/base/lib_refresh.c [arm] (priority: 12)
+[ 68% 20544/29876] //external/libncurses:libncurses clang ncurses/base/lib_restart.c [arm] (priority: 12)
+[ 68% 20545/29876] //external/libncurses:libncurses clang ncurses/base/lib_scanw.c [arm] (priority: 12)
+[ 68% 20546/29876] //external/libncurses:libncurses clang ncurses/base/lib_scroll.c [arm] (priority: 12)
+[ 68% 20547/29876] //external/libncurses:libncurses clang ncurses/base/lib_screen.c [arm] (priority: 12)
+[ 68% 20548/29876] //external/libncurses:libncurses clang ncurses/base/lib_scrollok.c [arm] (priority: 12)
+[ 68% 20549/29876] //external/libncurses:libncurses clang ncurses/base/lib_scrreg.c [arm] (priority: 12)
+[ 68% 20550/29876] //external/libncurses:libncurses clang ncurses/base/lib_set_term.c [arm] (priority: 12)
+[ 68% 20551/29876] //external/libncurses:libncurses clang ncurses/base/lib_slk.c [arm] (priority: 12)
+[ 68% 20552/29876] //external/libncurses:libncurses clang ncurses/base/lib_slkatr_set.c [arm] (priority: 12)
+[ 68% 20553/29876] //external/libncurses:libncurses clang ncurses/base/lib_slkatrof.c [arm] (priority: 12)
+[ 68% 20554/29876] //external/libncurses:libncurses clang ncurses/base/lib_slkatron.c [arm] (priority: 12)
+[ 68% 20555/29876] //external/libncurses:libncurses clang ncurses/base/lib_slkatrset.c [arm] (priority: 12)
+[ 68% 20556/29876] //external/libncurses:libncurses clang ncurses/base/lib_slkattr.c [arm] (priority: 12)
+[ 68% 20557/29876] //external/libncurses:libncurses clang ncurses/base/lib_slkclear.c [arm] (priority: 12)
+[ 68% 20558/29876] //external/libncurses:libncurses clang ncurses/base/lib_slkcolor.c [arm] (priority: 12)
+[ 68% 20559/29876] //external/libncurses:libncurses clang ncurses/base/lib_slkinit.c [arm] (priority: 12)
+[ 68% 20560/29876] //external/libncurses:libncurses clang ncurses/base/lib_slklab.c [arm] (priority: 12)
+[ 68% 20561/29876] //external/libncurses:libncurses clang ncurses/base/lib_slkrefr.c [arm] (priority: 12)
+[ 68% 20562/29876] //external/libncurses:libncurses clang ncurses/base/lib_slkset.c [arm] (priority: 12)
+[ 68% 20563/29876] //external/libncurses:libncurses clang ncurses/base/lib_slktouch.c [arm] (priority: 12)
+[ 68% 20564/29876] //external/libncurses:libncurses clang ncurses/base/lib_touch.c [arm] (priority: 12)
+[ 68% 20565/29876] //external/libncurses:libncurses clang ncurses/base/lib_ungetch.c [arm] (priority: 12)
+[ 68% 20566/29876] //external/libncurses:libncurses clang ncurses/base/lib_wattroff.c [arm] (priority: 12)
+[ 68% 20567/29876] //external/libncurses:libncurses clang ncurses/base/lib_vline.c [arm] (priority: 12)
+[ 68% 20568/29876] //external/libncurses:libncurses clang ncurses/base/lib_wattron.c [arm] (priority: 12)
+[ 68% 20569/29876] //external/libncurses:libncurses clang ncurses/base/lib_winch.c [arm] (priority: 12)
+[ 68% 20570/29876] //external/libncurses:libncurses clang ncurses/base/nc_panel.c [arm] (priority: 12)
+[ 68% 20571/29876] //external/libncurses:libncurses clang ncurses/base/lib_window.c [arm] (priority: 12)
+[ 68% 20572/29876] //external/libncurses:libncurses clang ncurses/base/new_pair.c [arm] (priority: 12)
+[ 68% 20573/29876] //external/libncurses:libncurses clang ncurses/base/resizeterm.c [arm] (priority: 12)
+[ 68% 20574/29876] //external/libncurses:libncurses clang ncurses/base/safe_sprintf.c [arm] (priority: 12)
+[ 68% 20575/29876] //external/libncurses:libncurses clang ncurses/base/tries.c [arm] (priority: 12)
+[ 68% 20576/29876] //external/libncurses:libncurses clang ncurses/base/use_window.c [arm] (priority: 12)
+[ 68% 20577/29876] //external/libncurses:libncurses clang ncurses/base/version.c [arm] (priority: 12)
+[ 68% 20578/29876] //external/libncurses:libncurses clang ncurses/base/vsscanf.c [arm] (priority: 12)
+[ 68% 20579/29876] //external/libncurses:libncurses clang ncurses/base/wresize.c [arm] (priority: 12)
+[ 68% 20580/29876] //external/libncurses:libncurses clang ncurses/tinfo/access.c [arm] (priority: 12)
+[ 68% 20581/29876] //external/libncurses:libncurses clang ncurses/tinfo/add_tries.c [arm] (priority: 12)
+[ 68% 20582/29876] //external/libncurses:libncurses clang ncurses/tinfo/alloc_entry.c [arm] (priority: 12)
+[ 68% 20583/29876] //external/libncurses:libncurses clang ncurses/tinfo/alloc_ttype.c [arm] (priority: 12)
+[ 68% 20584/29876] //external/libncurses:libncurses clang ncurses/tinfo/comp_error.c [arm] (priority: 12)
+[ 68% 20585/29876] //external/libncurses:libncurses clang ncurses/tinfo/captoinfo.c [arm] (priority: 12)
+[ 68% 20586/29876] //external/libncurses:libncurses clang ncurses/tinfo/comp_expand.c [arm] (priority: 12)
+[ 68% 20587/29876] //external/libncurses:libncurses clang ncurses/tinfo/comp_hash.c [arm] (priority: 12)
+[ 68% 20588/29876] //external/libncurses:libncurses clang ncurses/tinfo/comp_parse.c [arm] (priority: 12)
+[ 68% 20589/29876] //external/libncurses:libncurses clang ncurses/tinfo/comp_scan.c [arm] (priority: 12)
+[ 68% 20590/29876] //external/libncurses:libncurses clang ncurses/tinfo/db_iterator.c [arm] (priority: 12)
+[ 68% 20591/29876] //external/libncurses:libncurses clang ncurses/tinfo/entries.c [arm] (priority: 12)
+[ 68% 20592/29876] //external/libncurses:libncurses clang ncurses/tinfo/free_ttype.c [arm] (priority: 12)
+[ 68% 20593/29876] //external/libncurses:libncurses clang ncurses/tinfo/getenv_num.c [arm] (priority: 12)
+[ 68% 20594/29876] //external/libncurses:libncurses clang ncurses/tinfo/hashed_db.c [arm] (priority: 12)
+[ 68% 20595/29876] //external/libncurses:libncurses clang ncurses/tinfo/home_terminfo.c [arm] (priority: 12)
+[ 68% 20596/29876] //external/libncurses:libncurses clang ncurses/tinfo/init_keytry.c [arm] (priority: 12)
+[ 68% 20597/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_acs.c [arm] (priority: 12)
+[ 68% 20598/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_baudrate.c [arm] (priority: 12)
+[ 68% 20599/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_cur_term.c [arm] (priority: 12)
+[ 68% 20600/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_data.c [arm] (priority: 12)
+[ 68% 20601/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_has_cap.c [arm] (priority: 12)
+[ 68% 20602/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_kernel.c [arm] (priority: 12)
+[ 68% 20603/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_longname.c [arm] (priority: 12)
+[ 68% 20604/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_napms.c [arm] (priority: 12)
+[ 68% 20605/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_options.c [arm] (priority: 12)
+[ 68% 20606/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_print.c [arm] (priority: 12)
+[ 68% 20607/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_raw.c [arm] (priority: 12)
+[ 68% 20608/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_setup.c [arm] (priority: 12)
+[ 68% 20609/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_termcap.c [arm] (priority: 12)
+[ 68% 20610/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_termname.c [arm] (priority: 12)
+[ 68% 20611/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_tgoto.c [arm] (priority: 12)
+[ 68% 20612/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_ti.c [arm] (priority: 12)
+[ 68% 20613/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_tputs.c [arm] (priority: 12)
+[ 68% 20614/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_tparm.c [arm] (priority: 12)
+[ 69% 20615/29876] //external/libncurses:libncurses clang ncurses/tinfo/lib_ttyflags.c [arm] (priority: 12)
+[ 69% 20616/29876] //external/libncurses:libncurses clang ncurses/tinfo/make_hash.c [arm] (priority: 12)
+[ 69% 20617/29876] //external/libncurses:libncurses clang ncurses/tinfo/name_match.c [arm] (priority: 12)
+[ 69% 20618/29876] //external/libncurses:libncurses clang ncurses/tinfo/obsolete.c [arm] (priority: 12)
+[ 69% 20619/29876] //external/libncurses:libncurses clang ncurses/tinfo/read_entry.c [arm] (priority: 12)
+[ 69% 20620/29876] //external/libncurses:libncurses clang ncurses/tinfo/parse_entry.c [arm] (priority: 12)
+[ 69% 20621/29876] //external/libncurses:libncurses clang ncurses/tinfo/read_termcap.c [arm] (priority: 12)
+[ 69% 20622/29876] //external/libncurses:libncurses clang ncurses/tinfo/strings.c [arm] (priority: 12)
+[ 69% 20623/29876] //external/libncurses:libncurses clang ncurses/tinfo/use_screen.c [arm] (priority: 12)
+[ 69% 20624/29876] //external/libncurses:libncurses clang ncurses/tinfo/trim_sgr0.c [arm] (priority: 12)
+[ 69% 20625/29876] //external/libncurses:libncurses clang ncurses/trace/lib_trace.c [arm] (priority: 12)
+[ 69% 20626/29876] //external/libncurses:libncurses clang ncurses/tinfo/write_entry.c [arm] (priority: 12)
+[ 69% 20627/29876] //external/libncurses:libncurses clang ncurses/trace/varargs.c [arm] (priority: 12)
+[ 69% 20628/29876] //external/libncurses:libncurses clang ncurses/tty/hardscroll.c [arm] (priority: 12)
+[ 69% 20629/29876] //external/libncurses:libncurses clang ncurses/trace/visbuf.c [arm] (priority: 12)
+[ 69% 20630/29876] //external/libncurses:libncurses clang ncurses/tty/hashmap.c [arm] (priority: 12)
+[ 69% 20631/29876] //external/libncurses:libncurses clang ncurses/tty/lib_mvcur.c [arm] (priority: 12)
+[ 69% 20632/29876] //external/libncurses:libncurses clang ncurses/tty/lib_tstp.c [arm] (priority: 12)
+[ 69% 20633/29876] //external/libncurses:libncurses clang ncurses/tty/lib_twait.c [arm] (priority: 12)
+[ 69% 20634/29876] //external/libncurses:libncurses clang ncurses/tty/lib_vidattr.c [arm] (priority: 12)
+[ 69% 20635/29876] //external/libncurses:libncurses clang ncurses/widechar/charable.c [arm] (priority: 12)
+[ 69% 20636/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_add_wch.c [arm] (priority: 12)
+[ 69% 20637/29876] //external/libncurses:libncurses clang ncurses/tty/tty_update.c [arm] (priority: 12)
+[ 69% 20638/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_box_set.c [arm] (priority: 12)
+[ 69% 20639/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_cchar.c [arm] (priority: 12)
+[ 69% 20640/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_erasewchar.c [arm] (priority: 12)
+[ 69% 20641/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_get_wch.c [arm] (priority: 12)
+[ 69% 20642/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_hline_set.c [arm] (priority: 12)
+[ 69% 20643/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_get_wstr.c [arm] (priority: 12)
+[ 69% 20644/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_in_wch.c [arm] (priority: 12)
+[ 69% 20645/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_in_wchnstr.c [arm] (priority: 12)
+[ 69% 20646/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_ins_wch.c [arm] (priority: 12)
+[ 69% 20647/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_inwstr.c [arm] (priority: 12)
+[ 69% 20648/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_key_name.c [arm] (priority: 12)
+[ 69% 20649/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_pecho_wchar.c [arm] (priority: 12)
+[ 69% 20650/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_slk_wset.c [arm] (priority: 12)
+[ 69% 20651/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_unget_wch.c [arm] (priority: 12)
+[ 69% 20652/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_vline_set.c [arm] (priority: 12)
+[ 69% 20653/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_vid_attr.c [arm] (priority: 12)
+[ 69% 20654/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_wacs.c [arm] (priority: 12)
+[ 69% 20655/29876] //external/libncurses:libncurses clang ncurses/widechar/lib_wunctrl.c [arm] (priority: 12)
+[ 69% 20656/29876] //external/libncurses:libncurses clang ncurses/widechar/widechars.c [arm] (priority: 12)
+[ 69% 20657/29876] //external/libncurses:libncurses clang ncurses/codes.c [arm] (priority: 12)
+[ 69% 20658/29876] //external/libncurses:libncurses clang ncurses/comp_captab.c [arm] (priority: 12)
+[ 69% 20659/29876] //external/libncurses:libncurses clang ncurses/comp_userdefs.c [arm] (priority: 12)
+[ 69% 20660/29876] //external/libncurses:libncurses clang ncurses/expanded.c [arm] (priority: 12)
+[ 69% 20661/29876] //external/libncurses:libncurses clang ncurses/fallback.c [arm] (priority: 12)
+[ 69% 20662/29876] //external/libncurses:libncurses clang ncurses/lib_keyname.c [arm] (priority: 12)
+[ 69% 20663/29876] //external/libncurses:libncurses clang ncurses/names.c [arm] (priority: 12)
+[ 69% 20664/29876] //external/libncurses:libncurses clang ncurses/lib_gen.c [arm] (priority: 12)
+[ 69% 20665/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-E/android_arm64_armv8-a/Eterm (priority: 12)
+[ 69% 20666/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-a/android_arm64_armv8-a/a210 (priority: 12)
+[ 69% 20667/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-c/android_arm64_armv8-a/c100 (priority: 12)
+[ 69% 20668/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-d/android_arm64_armv8-a/d132 (priority: 12)
+[ 69% 20669/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-h/android_arm64_armv8-a/h-100 (priority: 12)
+[ 69% 20670/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-l/android_arm64_armv8-a/la120 (priority: 12)
+[ 69% 20671/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-m/android_arm64_armv8-a/m2-nam (priority: 12)
+[ 69% 20672/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-p/android_arm64_armv8-a/p12 (priority: 12)
+[ 69% 20673/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-r/android_arm64_armv8-a/rbcomm (priority: 12)
+[ 69% 20674/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-s/android_arm64_armv8-a/s4 (priority: 12)
+[ 69% 20675/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-t/android_arm64_armv8-a/t10 (priority: 12)
+[ 69% 20676/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-v/android_arm64_armv8-a/v200-nam (priority: 12)
+[ 69% 20677/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wezterm (priority: 12)
+[ 69% 20678/29876] cp /home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/x10term (priority: 12)
+[ 69% 20679/29876] //external/libncurses:libncurses clang ncurses/unctrl.c [arm] (priority: 12)
+[ 69% 20680/29876] //external/libncurses:libncurses_recovery strip libncurses_recovery.so (priority: 12)
+[ 69% 20681/29876] //system/netd/client:libnetd_client clang++ FwmarkClient.cpp (priority: 12)
+[ 69% 20682/29876] //system/netd/client:libnetd_client clang++ FwmarkClient.cpp [arm] (priority: 12)
+[ 69% 20683/29876] //system/netd/client:libnetd_client clang++ NetdClient.cpp (priority: 12)
+[ 69% 20684/29876] //external/libnl:libnl clang lib/addr.c (priority: 12)
+[ 69% 20685/29876] //external/libnl:libnl clang lib/attr.c (priority: 12)
+[ 69% 20686/29876] //external/libnl:libnl clang lib/cache.c (priority: 12)
+[ 69% 20687/29876] //external/libnl:libnl clang lib/cache_mngr.c (priority: 12)
+[ 69% 20688/29876] //external/libnl:libnl clang lib/cache_mngt.c (priority: 12)
+[ 69% 20689/29876] //external/libnl:libnl clang lib/data.c (priority: 12)
+[ 69% 20690/29876] //system/netd/client:libnetd_client clang++ NetdClient.cpp [arm] (priority: 12)
+[ 69% 20691/29876] //external/libnl:libnl clang lib/error.c (priority: 12)
+[ 69% 20692/29876] //external/libnl:libnl clang lib/handlers.c (priority: 12)
+[ 69% 20693/29876] //external/libnl:libnl clang lib/hash.c (priority: 12)
+[ 69% 20694/29876] //external/libnl:libnl clang lib/hashtable.c (priority: 12)
+[ 69% 20695/29876] //external/libnl:libnl clang lib/mpls.c (priority: 12)
+[ 69% 20696/29876] //external/libnl:libnl clang lib/msg.c (priority: 12)
+[ 69% 20697/29876] //external/libnl:libnl clang lib/nl.c (priority: 12)
+[ 69% 20698/29876] //external/libnl:libnl clang lib/object.c (priority: 12)
+[ 69% 20699/29876] //external/libnl:libnl clang lib/socket.c (priority: 12)
+[ 69% 20700/29876] //external/libnl:libnl clang lib/version.c (priority: 12)
+[ 69% 20701/29876] //external/libnl:libnl clang lib/utils.c (priority: 12)
+[ 69% 20702/29876] //external/libnl:libnl clang lib/fib_lookup/lookup.c (priority: 12)
+[ 69% 20703/29876] //external/libnl:libnl clang lib/fib_lookup/request.c (priority: 12)
+[ 69% 20704/29876] //external/libnl:libnl clang lib/genl/ctrl.c (priority: 12)
+[ 69% 20705/29876] //external/libnl:libnl clang lib/genl/family.c (priority: 12)
+[ 69% 20706/29876] //external/libnl:libnl clang lib/genl/genl.c (priority: 12)
+[ 69% 20707/29876] //external/libnl:libnl clang lib/genl/mngt.c (priority: 12)
+[ 69% 20708/29876] //external/libnl:libnl clang lib/netfilter/nfnl.c (priority: 12)
+[ 69% 20709/29876] //external/libnl:libnl clang lib/route/addr.c (priority: 12)
+[ 69% 20710/29876] //external/libnl:libnl clang lib/route/link.c (priority: 12)
+[ 69% 20711/29876] //external/libnl:libnl clang lib/route/link/api.c (priority: 12)
+[ 69% 20712/29876] //external/libnl:libnl clang lib/route/link/macsec.c (priority: 12)
+[ 69% 20713/29876] //external/libnl:libnl clang lib/route/link/sriov.c (priority: 12)
+[ 69% 20714/29876] //external/libnl:libnl clang lib/route/link/vlan.c (priority: 12)
+[ 69% 20715/29876] //external/libnl:libnl clang lib/route/nexthop.c (priority: 12)
+[ 69% 20716/29876] //external/libnl:libnl clang lib/route/nexthop_encap.c (priority: 12)
+[ 69% 20717/29876] //external/libnl:libnl clang lib/route/nh_encap_mpls.c (priority: 12)
+[ 69% 20718/29876] //external/libnl:libnl clang lib/route/route.c (priority: 12)
+[ 69% 20719/29876] //external/libnl:libnl clang lib/route/route_obj.c (priority: 12)
+[ 69% 20720/29876] //external/libnl:libnl clang lib/route/route_utils.c (priority: 12)
+[ 69% 20721/29876] //external/libnl:libnl clang lib/route/rtnl.c (priority: 12)
+[ 69% 20722/29876] //external/libnl:libnl clang lib/addr.c [arm] (priority: 12)
+[ 69% 20723/29876] //external/libnl:libnl clang lib/attr.c [arm] (priority: 12)
+[ 69% 20724/29876] //external/libnl:libnl clang lib/cache.c [arm] (priority: 12)
+[ 69% 20725/29876] //external/libnl:libnl clang lib/cache_mngr.c [arm] (priority: 12)
+[ 69% 20726/29876] //external/libnl:libnl clang lib/data.c [arm] (priority: 12)
+[ 69% 20727/29876] //external/libnl:libnl clang lib/cache_mngt.c [arm] (priority: 12)
+[ 69% 20728/29876] //external/libnl:libnl clang lib/error.c [arm] (priority: 12)
+[ 69% 20729/29876] //external/libnl:libnl clang lib/handlers.c [arm] (priority: 12)
+[ 69% 20730/29876] //external/libnl:libnl clang lib/hash.c [arm] (priority: 12)
+[ 69% 20731/29876] //external/libnl:libnl clang lib/hashtable.c [arm] (priority: 12)
+[ 69% 20732/29876] //external/libnl:libnl clang lib/mpls.c [arm] (priority: 12)
 == out/error.log
