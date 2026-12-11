@@ -1,0 +1,483 @@
+
+name: Build AERA recovery (CPH1989, v5)
+
+on:
+  push:
+    branches: [aera-16.0-v5]
+    # Doc-only pushes must not burn a 6-hour runner (the 2026-11-16 README push did).
+    paths-ignore:
+      - '**.md'
+      - '.gitignore'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write   # prune stale actions/cache entries (see "Prune stale caches")
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 360
+    env:
+      AERA_BUILD_DEVICE: CPH1989
+      LC_ALL: C
+
+    steps:
+      - name: Free disk space and add swap
+        shell: bash
+        run: |
+          df -h
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache /usr/local/share/boost \
+            /usr/share/swift /usr/local/.ghcup /usr/local/share/powershell /usr/local/share/chromium \
+            /usr/share/miniconda /opt/microsoft /opt/az /usr/lib/google-cloud-sdk /usr/lib/jvm /usr/lib/firefox \
+            /usr/local/aws-cli /usr/local/aws-sam-cli /usr/local/julia* /usr/local/n /opt/google /usr/local/graalvm
+          sudo docker image prune -af || true
+          # Docker is never used by this build: prune with the daemon up,
+          # then stop the daemons and drop their data or rm reclaims nothing.
+          sudo docker system prune -af --volumes 2>/dev/null || true
+          sudo systemctl stop docker.service docker.socket containerd 2>/dev/null || true
+          sudo rm -rf /var/lib/docker /var/lib/containerd
+
+          # Snap packages (LXD etc.): their squashfs images are loop-mounted,
+          # so unmount first or deleting the files frees no space.
+          sudo systemctl stop snapd snapd.socket snapd.seeded.service 2>/dev/null || true
+          for m in $(awk '/ squashfs /{print $2}' /proc/mounts | sort -r); do
+            sudo umount -f "$m" 2>/dev/null || sudo umount -l "$m" 2>/dev/null || true
+          done
+          sudo rm -rf /var/lib/snapd /var/cache/snapd /snap
+
+          # Docs, man pages and translations are dead weight in a headless
+          # build; apt lists come back with apt-get update in the next step.
+          sudo rm -rf /usr/share/doc /usr/share/man /usr/share/locale /var/lib/apt/lists/*
+          sudo journalctl --rotate --vacuum-time=1s 2>/dev/null || true
+          sudo apt-get clean
+          sudo swapoff -a || true
+          sudo rm -f /swapfile /mnt/swapfile
+          ROOT_FREE=$(df --output=avail -BG / | tail -1 | tr -dc 0-9)
+          MNT_FREE=$(df --output=avail -BG /mnt 2>/dev/null | tail -1 | tr -dc 0-9)
+          echo "free GB after cleanup: /=${ROOT_FREE:-0} /mnt=${MNT_FREE:-0}"
+
+          if [ "${MNT_FREE:-0}" -gt "${ROOT_FREE:-0}" ]; then
+            sudo mkdir -p /mnt/aera
+            sudo chown "$(id -u):$(id -g)" /mnt/aera
+            rm -rf "$GITHUB_WORKSPACE/aera"
+            ln -sfn /mnt/aera "$GITHUB_WORKSPACE/aera"
+            BIG=/mnt
+            BIGFREE=$MNT_FREE
+          else
+            mkdir -p "$GITHUB_WORKSPACE/aera"
+            BIG=/
+            BIGFREE=$ROOT_FREE
+          fi
+
+          echo "source tree on: $BIG ($BIGFREE GB free)"
+          # What still eats the disk, in case another round of cleanup is needed.
+          sudo du -xh --max-depth=1 / 2>/dev/null | sort -rh | head -12
+          df -h
+
+      - name: Install build dependencies
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y git-core gnupg flex bison build-essential zip curl zlib1g-dev \
+            libc6-dev-i386 libncurses5 lib32z1-dev x11proto-core-dev libx11-dev libgl1-mesa-dev \
+            libxml2-utils xsltproc unzip fontconfig python3 python-is-python3 bc rsync lz4 \
+            libssl-dev cpio xz-utils zstd ccache
+
+          mkdir -p ~/bin
+          curl -s https://storage.googleapis.com/git-repo-downloads/repo -o ~/bin/repo
+          chmod a+x ~/bin/repo
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+
+          git config --global user.name "ci"
+          git config --global user.email "ci@users.noreply.github.com"
+          git config --global color.ui false
+
+      - name: Restore ccache
+        continue-on-error: true   # a cache-service hiccup must not kill a 1.5 h run
+        uses: actions/cache/restore@v4
+        with:
+          path: aera/out/ccache
+          key: ccache-aera16-v5-${{ github.run_id }}
+          restore-keys: |
+            ccache-aera16-v5-
+
+      - name: Restore source cache
+        id: srccache
+        continue-on-error: true   # worst case: one cold sync
+        uses: actions/cache/restore@v4
+        with:
+          # Per-run key + restore-keys: always restore the newest previous
+          # snapshot and always save a fresh one (GitHub caches are
+          # immutable, so a stable key can never be refreshed).
+          path: aera-src-cache.tar.zst
+          key: aera-src-aera16-${{ github.run_id }}
+          restore-keys: |
+            aera-src-aera16-
+
+      - name: Sync AERA 16.0 sources
+        shell: bash
+        run: |
+          mkdir -p "$GITHUB_WORKSPACE/aera"
+          cd "$GITHUB_WORKSPACE/aera"
+
+          sync_tree() {
+            repo init -u https://github.com/AERA-Recovery/android_manifest.git -b aera-16.0 --depth=1 &&
+            repo sync -c -j8 --force-sync --no-clone-bundle --no-tags
+          }
+
+          # Seed .repo from the bounded source cache (git object stores for the
+          # biggest projects) so repo sync only has to fetch the delta.
+          SRCTAR="$GITHUB_WORKSPACE/aera-src-cache.tar.zst"
+          SEEDED=false
+          if [ -f "$SRCTAR" ]; then
+            echo "source cache: $(stat -c %s "$SRCTAR") bytes, extracting..."
+            mkdir -p .repo
+            if tar --use-compress-program='zstd -T0' -xf "$SRCTAR" -C .repo; then
+              SEEDED=true
+              echo "seeded .repo: $(du -sh .repo 2>/dev/null | cut -f1), $(find .repo/project-objects -type d -name '*.git' 2>/dev/null | wc -l) object stores"
+            else
+              echo "source cache is corrupt, syncing cold" >&2
+              rm -rf .repo
+            fi
+          else
+            echo "no source cache, full sync"
+          fi
+
+          if ! sync_tree; then
+            if [ "$SEEDED" = true ]; then
+              echo "::warning::sync with the seeded .repo failed, wiping the seed and retrying cold"
+              rm -rf .repo
+            else
+              echo "::warning::sync failed, retrying (repo sync resumes)"
+            fi
+            sync_tree
+          fi
+
+          df -h /
+
+      - name: Snapshot source cache
+        id: srcsnap
+        shell: bash
+        run: |
+          # Rebuild the bounded source cache after every sync: manifests, every
+          # chosen project's small git config dir, and the largest git object
+          # stores, capped at ~6.2 GB so that one source cache plus the 3 GB
+          # ccache fits GitHub's 10 GB cache quota (git packs barely compress,
+          # so the tar stays near raw size). The "Prune stale caches" step
+          # deletes older generations so the quota never overflows.
+          # Only project dirs whose object store made it into the budget are
+          # included; the rest are simply re-cloned on the next cold sync.
+          TAR="$GITHUB_WORKSPACE/aera-src-cache.tar.zst"
+          rm -f "$TAR"
+          cd "$GITHUB_WORKSPACE/aera/.repo" || { echo "no .repo, skipping"; exit 0; }
+
+          BUDGET=$((6 * 1024 * 1024 * 1024 + 200 * 1024 * 1024))   # 6.2 GB
+          # Modern repo (2.x) layout: projects/<path>.git/objects is a symlink
+          # into project-objects/<owner>/<repo>.git/objects (there are no
+          # alternates files), and object stores live in nested owner dirs
+          # (project-objects/platform/build.git, not project_build.git).
+          # Pick whole object stores biggest-first until the budget is full.
+          USED=$(du -sb manifests manifests.git 2>/dev/null | awk '{s+=$1} END{print s+0}' || true)
+          STORES=""
+          LIST="manifests manifests.git"
+          while IFS=$'\t' read -r sz p; do
+            [ "$((USED + sz))" -gt "$BUDGET" ] && continue
+            store=${p#project-objects/}
+            STORES="$STORES$store "
+            LIST="$LIST $p"
+            USED=$((USED + sz))
+          done < <(find project-objects -type d -name '*.git' -exec du -sb {} + 2>/dev/null | sort -rn)
+          echo "cached object stores:$(echo $STORES | wc -w), raw budget used: $((USED / 1024 / 1024)) MB"
+
+          # NOTE: do NOT reset LIST here — the tar must carry the object
+          # stores selected above, not just the per-project gitdirs. A gitdir
+          # whose "objects" symlink dangles (store not in the tar) forces a
+          # full re-clone at best and breaks repo sync at worst.
+          while IFS= read -r d; do
+            # repo 2.x points projects/<path>.git/objects at the shared store
+            # with a relative symlink; older repo versions used an
+            # objects/info/alternates file. Support both so the snapshot
+            # survives a repo layout change.
+            target=""
+            if [ -L "$d/objects" ]; then
+              target=$(readlink "$d/objects")
+            elif [ -f "$d/objects/info/alternates" ]; then
+              target=$(head -n1 "$d/objects/info/alternates")
+            fi
+            case "$target" in
+              *project-objects/*) ;;
+              *) continue ;;
+            esac
+            store=${target#*project-objects/}
+            store=${store%/objects}
+            store=${store%/}
+            case " $STORES " in
+              *" $store "*) LIST="$LIST $d" ;;
+            esac
+          done < <(find projects -type d -name '*.git' 2>/dev/null)
+          echo "snapshot entries: $(echo $LIST | wc -w)"
+
+          if ! tar --use-compress-program='zstd -T0' -cf "$TAR" $LIST; then
+            echo "tar failed, skipping source cache" >&2
+            rm -f "$TAR"
+            exit 0
+          fi
+          SIZE=$(stat -c %s "$TAR")
+          echo "source cache tarball: $SIZE bytes"
+          if [ "$SIZE" -lt $((100 * 1024 * 1024)) ]; then
+            echo "snapshot too small, refusing to cache" >&2
+            rm -f "$TAR"
+            exit 0
+          fi
+          echo "ok=true" >> "$GITHUB_OUTPUT"
+
+      - name: Save source cache
+        if: steps.srcsnap.outputs.ok == 'true'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: aera-src-cache.tar.zst
+          key: aera-src-aera16-${{ github.run_id }}
+
+      - name: Checkout device tree
+        uses: actions/checkout@v4
+        with:
+          path: aera/device/oppo/CPH1989
+
+      - name: Apply device patches to AERA sources
+        # Tree-local patches against the AERA source repos, applied after every
+        # sync (the trees come out of .repo pristine, so this never double-
+        # applies) and before the build. A patch that no longer applies must
+        # not brick the build: warn loudly and continue without it.
+        shell: bash
+        run: |
+          AERA="$GITHUB_WORKSPACE/aera"
+          DEV="$AERA/device/oppo/CPH1989"
+          apply_one() {  # $1 = patch file, $2 = repo dir under $AERA
+            echo "== applying $(basename "$1") to $2"
+            if git -C "$AERA/$2" apply --check "$1" 2>/dev/null; then
+              git -C "$AERA/$2" apply "$1" && echo "applied cleanly"
+            elif patch -d "$AERA/$2" -p1 --batch --forward --silent < "$1"; then
+              echo "applied with patch(1)"
+            else
+              echo "::warning::$(basename "$1") failed to apply to $2 - building WITHOUT it"
+            fi
+          }
+          apply_one "$DEV/patches/system_vold-tolerant-user0-bindmount.patch" system/vold
+
+      - name: Prepare ci-logs branch
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -s -o /dev/null -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$GITHUB_REPOSITORY/git/refs" \
+            -d "{\"ref\":\"refs/heads/ci-logs\",\"sha\":\"$GITHUB_SHA\"}" || true
+
+      - name: Disk and memory diagnostics
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            df -h
+            swapon --show
+            free -m
+            du -sh "$GITHUB_WORKSPACE/aera/.repo" 2>/dev/null
+            du -sh --exclude=.repo "$GITHUB_WORKSPACE/aera" 2>/dev/null
+          } > "$GITHUB_WORKSPACE/build.log" 2>&1
+
+          bash "$GITHUB_WORKSPACE/aera/device/oppo/CPH1989/.github/ci-push-log.sh"
+
+      - name: Free build disk (drop uploaded snapshot and .repo)
+        # The 2026-12-04 run died at 95% with a 100% full disk (192 MB free)
+        # while RAM was fine and swap was 99% unused — this is a disk problem
+        # only. The source snapshot is already uploaded to the Actions cache by
+        # "Save source cache", and .repo is only needed while syncing (the next
+        # run re-seeds it from the uploaded snapshot). The build itself never
+        # reads either. The swapfile is deliberately left untouched.
+        shell: bash
+        run: |
+          TAR="$GITHUB_WORKSPACE/aera-src-cache.tar.zst"
+          if [ -f "$TAR" ]; then
+            echo "uploaded source snapshot still on disk: $(du -h "$TAR" | cut -f1) — deleting local copy"
+            rm -f "$TAR"
+          fi
+          if [ -d "$GITHUB_WORKSPACE/aera/.repo" ]; then
+            echo ".repo (git object stores, re-seeded next run from cache): $(du -sh "$GITHUB_WORKSPACE/aera/.repo" | cut -f1)"
+            rm -rf "$GITHUB_WORKSPACE/aera/.repo"
+          fi
+          df -h /
+
+      - name: Add disk swap for soong_build
+        shell: bash
+        run: |
+          sudo swapoff -a || true
+          sudo rm -f /swapfile /mnt/swapfile
+
+          ROOT_FREE=$(df --output=avail -BG / | tail -1 | tr -dc 0-9)
+          MNT_FREE=$(df --output=avail -BG /mnt 2>/dev/null | tail -1 | tr -dc 0-9)
+
+          echo "free GB: /=$ROOT_FREE /mnt=${MNT_FREE:-0}"
+
+          if [ "${MNT_FREE:-0}" -ge 26 ]; then
+            SWF=/mnt/swapfile
+            FREE=$MNT_FREE
+            SZ=$(( FREE - 2 ))
+          else
+            SWF=/swapfile
+            FREE=$ROOT_FREE
+            SZ=$(( FREE - 14 ))
+          fi
+
+          [ "$SZ" -gt 28 ] && SZ=28
+
+          if [ "$SZ" -ge 8 ]; then
+            sudo fallocate -l ${SZ}G "$SWF" &&
+            sudo chmod 600 "$SWF" &&
+            sudo mkswap "$SWF" >/dev/null &&
+            sudo swapon "$SWF"
+          fi
+
+          sudo systemctl stop docker.socket docker containerd snapd mysql postgresql apache2 nginx php8.1-fpm 2>/dev/null || true
+
+          sync
+          echo 3 | sudo tee /proc/sys/vm/drop_caches >/dev/null
+          sudo sysctl vm.swappiness=100
+
+          df -h
+          swapon --show
+          free -h
+
+      - name: Build recovery image
+        id: build
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          PUSH="bash $GITHUB_WORKSPACE/aera/device/oppo/CPH1989/.github/ci-push-log.sh"
+
+          trap "$PUSH" EXIT
+          trap "$PUSH; exit 143" TERM
+
+          cd "$GITHUB_WORKSPACE/aera"
+
+          export ALLOW_MISSING_DEPENDENCIES=true
+
+          # Store ccache inside the writable Android output directory.
+          export CCACHE_DIR="$GITHUB_WORKSPACE/aera/out/ccache"
+          mkdir -p "$CCACHE_DIR"
+
+          export USE_CCACHE=1
+          export CCACHE_EXEC=/usr/bin/ccache
+          export CCACHE_MAXSIZE=3G
+          export CCACHE_COMPRESS=1
+          export CCACHE_NOHASHDIR=1
+          export CCACHE_COMPILERCHECK=content
+          export CCACHE_SLOPPINESS=include_file_mtime,include_file_ctime,time_macros
+          export CCACHE_BASEDIR="$(readlink -f "$GITHUB_WORKSPACE/aera")"
+
+          ccache -M 3G
+          ccache -z
+
+          # Keep soong_build's Go heap small.
+          export GOGC=40
+          export GOMEMLIMIT=11GiB
+          export GOMAXPROCS=2
+
+          source build/envsetup.sh
+          lunch twrp_CPH1989-bp2a-eng
+
+          # Push build log every 2 minutes.
+          (
+            while true; do
+              sleep 120
+              $PUSH
+            done
+          ) &
+
+          mka adbd recoveryimage -j2 2>&1 | tee "$GITHUB_WORKSPACE/build.log"
+
+      - name: ccache stats
+        if: always()
+        shell: bash
+        run: |
+          export CCACHE_DIR="$GITHUB_WORKSPACE/aera/out/ccache"
+          ccache -s 2>&1 | tail -12 || true
+
+      - name: Save ccache
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: aera/out/ccache
+          key: ccache-aera16-v5-${{ github.run_id }}
+
+      - name: Header and ramdisk audit
+        if: always() && steps.build.outcome == 'success'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash "$GITHUB_WORKSPACE/aera/device/oppo/CPH1989/.github/ci-audit.sh"
+
+      - name: Permissive variant
+        shell: bash
+        run: |
+          bash "$GITHUB_WORKSPACE/aera/device/oppo/CPH1989/.github/ci-variants.sh"
+
+      - name: Upload permissive image
+        uses: actions/upload-artifact@v4
+        with:
+          name: recovery-permissive
+          path: variants/recovery_permissive.img
+          if-no-files-found: error
+
+      - name: Upload recovery image
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: recovery-CPH1989
+          path: aera/out/target/product/CPH1989/recovery.img
+          if-no-files-found: error
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: |
+            build.log
+            aera/out/error.log
+          if-no-files-found: warn
+
+      - name: Prune stale caches
+        # actions/cache storage is 10 GB per repo. The per-run ccache keys
+        # used to pile up (3 GB each) until quota eviction ate the 6.2 GB
+        # source cache, forcing full re-syncs. Keep only the newest entry of
+        # each prefix: 6.2 GB source + 3 GB ccache = 9.2 GB, always in budget.
+        if: always()
+        continue-on-error: true
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for PREFIX in aera-src-aera16- ccache-aera16-v5-; do
+            curl -s -H "Authorization: Bearer $GH_TOKEN" \
+              "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/caches?key=$PREFIX&per_page=100" \
+              | python3 -c 'import sys, json; [print(c["id"], c["key"], c["size_in_bytes"]) for c in sorted(json.load(sys.stdin).get("actions_caches", []), key=lambda c: c["last_accessed_at"], reverse=True)[1:]]' \
+              | while read -r id key size; do
+                  echo "pruning $key ($size bytes)"
+                  curl -s -o /dev/null -X DELETE \
+                    -H "Authorization: Bearer $GH_TOKEN" \
+                    "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/caches/$id"
+                done || true
+          done
+          echo "cache pruning done"

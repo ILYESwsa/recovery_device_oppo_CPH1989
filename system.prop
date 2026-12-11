@@ -1,18 +1,20 @@
-ro.display.series=Oppo Reno2 F
-ro.product.board=mt6771
-ro.board.platform=mt6771
+# SPDX-License-Identifier: Apache-2.0
 ro.mediatek.platform=MT6771
-ro.treble.enabled=true
-ro.vndk.version=30
+ro.hardware=mt6771
 
-#for ota updates
-ro.product.device=OP4C4B
-ro.product.product.device=OP4C4B
-ro.product.name=CPH1989
-ro.commonsoft.ota=OP4C4B
-ro.separate.soft=19533
+# Explicitly A-only: AERA's installer reads this (install.cpp, twrpinstall,
+# twrp-functions) to decide between the A/B and non-A/B code paths.
+ro.build.ab_update=false
 
-#crypto
+# Stock ROM is system-as-root (device launched with Android 9, where SAR was
+# mandatory). AERA itself reads the mounted ROM's own build.prop at runtime
+# (TWFunc::Has_System_Root); this prop advertises SAR to zip installers.
+ro.build.system_root_image=true
+
+# Crypto (ported from the android-12.1 tree): Trustonic TEE is present and
+# /data uses FBE with fscrypt v1 policies (aes-256-xts:aes-256-cts:v1 in the
+# fstab). ro.crypto.volume.filenames_mode + the fs ioc key ioctls steer
+# vold's FsCrypt down the legacy policy path, matching the stock ROM.
 ro.vendor.mtk_trustonic_tee_support=1
 ro.crypto.volume.filenames_mode=aes-256-cts
 ro.crypto.uses_fs_ioc_add_encryption_key=true
