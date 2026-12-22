@@ -188,6 +188,15 @@ AERA_EXCLUDE_DEFAULT_USB_INIT := true
 AERA_UI_ADAPTIVE_RESOLUTION := true
 AERA_EXCLUDE_APEX := true
 
+# Wi-Fi (AERA wlan stack: wifi scene, scan/connect, supplicant link, DHCP,
+# ADB/fastbootd over Wi-Fi). The MediaTek CONSYS_6771 combo WLAN driver is
+# built into the prebuilt kernel (CONFIG_MTK_COMBO_WIFI=y), so no modules are
+# needed; init.recovery.wifi.rc starts wpa_supplicant on sys.aera.wlan.up=1
+# with the /tmp/recovery/sockets control dir that wlan.cpp connects to.
+# wpa_supplicant/wpa_cli/dhcptool and the supplicant HAL libs are pulled in
+# by TWRP_REQUIRED_MODULES when this flag is on (aera_build.mk).
+AERA_ENABLE_WLAN := 1
+
 # MTP. The MediaTek kernel provides MTP through /dev/mtp_usb (configfs
 # function mtp.gs0), not through FunctionFS. AERA's MTP server opens that node
 # once as a "control" descriptor and then opens it again with O_RDWR in
