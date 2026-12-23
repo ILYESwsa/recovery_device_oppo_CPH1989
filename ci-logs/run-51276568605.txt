@@ -1,258 +1,258 @@
-== Wed Dec 23 09:29:19 UTC 2026 run=51276568605 sha=12fcf97b10a12a13a486ff6cb5f0b241c027ba0c
+== Wed Dec 23 09:31:22 UTC 2026 run=51276568605 sha=12fcf97b10a12a13a486ff6cb5f0b241c027ba0c
                total        used        free      shared  buff/cache   available
-Mem:           15988        5731         849          32        9407        9878
+Mem:           15988        5737         693          32        9557        9872
 Swap:          28671         184       28487
-/dev/root       146G  113G   33G  78% /
+/dev/root       146G  114G   33G  78% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 52% 14985/28737] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/wcslcpy.c (priority: 13)
-[ 52% 14986/28737] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/wcswidth.c (priority: 13)
-[ 52% 14987/28737] //bionic/libc:libc_openbsd clang bionic/fts.c (priority: 13)
-[ 52% 14988/28737] //bionic/libc:libc_openbsd clang++ stdio/vfprintf.cpp (priority: 13)
-[ 52% 14989/28737] //bionic/libc:libc_openbsd clang++ stdio/vfwprintf.cpp (priority: 13)
-[ 52% 14990/28737] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/stpncpy.c (priority: 13)
-[ 52% 14991/28737] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcat.c (priority: 13)
-[ 52% 14992/28737] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strncat.c (priority: 13)
-[ 52% 14993/28737] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strncpy.c (priority: 13)
-[ 52% 14994/28737] //bionic/libc:libc_openbsd_large_stack clang upstream-openbsd/lib/libc/string/strstr.c (priority: 13)
-[ 52% 14995/28737] //bionic/libc:libc_openbsd_large_stack clang upstream-openbsd/lib/libc/string/memmem.c (priority: 13)
-[ 52% 14996/28737] //bionic/libc:libc_syscalls clang++ bionic/__set_errno.cpp (priority: 13)
-[ 52% 14997/28737] //bionic/libc:libc_syscalls clang syscalls-arm64.S (priority: 13)
-[ 52% 14998/28737] //bionic/libc:libc_tzcode clang tzcode/asctime.c (priority: 13)
-[ 52% 14999/28737] //bionic/libc:libc_static_dispatch clang++ arch-arm64/dynamic_function_dispatch.cpp (priority: 13)
-[ 52% 15000/28737] //bionic/libc:libc_tzcode clang tzcode/difftime.c (priority: 13)
-[ 52% 15001/28737] //bionic/libc:libc_tzcode clang tzcode/localtime.c (priority: 13)
-[ 52% 15002/28737] //bionic/libc:libc_tzcode clang tzcode/strftime.c (priority: 13)
-[ 52% 15003/28737] //bionic/libc:libc_tzcode clang tzcode/strptime.c (priority: 13)
-[ 52% 15004/28737] //bionic/libc:libc_tzcode clang upstream-openbsd/lib/libc/locale/_def_time.c (priority: 13)
-[ 52% 15005/28737] //bionic/libc:libc_tzcode clang++ tzcode/bionic.cpp (priority: 13)
-[ 52% 15006/28737] //bionic/libc:libc_tzcode clang upstream-freebsd/lib/libc/locale/wcsftime.c (priority: 13)
-[ 52% 15007/28737] //bionic/libc:libc_unwind_static clang++ bionic/dl_iterate_phdr_static.cpp (priority: 13)
-[ 52% 15008/28737] //bionic/libc:libc_unwind_static clang++ bionic/dl_iterate_phdr_static.cpp (priority: 13)
-[ 52% 15009/28737] //external/libcap:libcap strip libcap.so (priority: 13)
-[ 52% 15010/28737] //external/libcap:libcap strip libcap.so [arm] (priority: 13)
-[ 52% 15011/28737] //external/libcap:libcap clang libcap/cap_alloc.c (priority: 13)
-[ 52% 15012/28737] //external/libcap:libcap clang libcap/cap_extint.c (priority: 13)
-[ 52% 15013/28737] //external/libcap:libcap clang libcap/cap_file.c (priority: 13)
-[ 52% 15014/28737] //external/libcap:libcap clang libcap/cap_flag.c (priority: 13)
-[ 52% 15015/28737] //external/libcap:libcap clang libcap/cap_proc.c (priority: 13)
-[ 52% 15016/28737] //external/libcap:libcap clang libcap/cap_text.c (priority: 13)
-[ 52% 15017/28737] //external/libcap:libcap clang libcap/cap_alloc.c (priority: 13)
-[ 52% 15018/28737] //external/libcap:libcap clang libcap/cap_extint.c (priority: 13)
-[ 52% 15019/28737] //external/libcap:libcap clang libcap/cap_file.c (priority: 13)
-[ 52% 15020/28737] //external/libcap:libcap clang libcap/cap_flag.c (priority: 13)
-[ 52% 15021/28737] //external/libcap:libcap clang libcap/cap_proc.c (priority: 13)
-[ 52% 15022/28737] //external/libcap:libcap clang libcap/cap_text.c (priority: 13)
-[ 52% 15023/28737] //external/libchrome:libchrome generate toc libchrome.so (priority: 13)
-[ 52% 15024/28737] //system/core/healthd:libcharger_sysprop clang++ sysprop/charger.sysprop.cpp (priority: 13)
-[ 52% 15025/28737] //system/incremental_delivery/sysprop:libcom.android.sysprop.incremental clang++ sysprop/IncrementalProperties.sysprop.cpp [arm] (priority: 13)
-[ 52% 15026/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_bool.cc (priority: 13)
-[ 52% 15027/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_d2i_fp.cc (priority: 13)
-[ 52% 15028/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_bitstr.cc (priority: 13)
-[ 52% 15029/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_dup.cc (priority: 13)
-[ 52% 15030/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_i2d_fp.cc (priority: 13)
-[ 52% 15031/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_gentm.cc (priority: 13)
-[ 52% 15032/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_mbstr.cc (priority: 13)
-[ 52% 15033/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_int.cc (priority: 13)
-[ 52% 15034/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_octet.cc (priority: 13)
-[ 52% 15035/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_object.cc (priority: 13)
-[ 52% 15036/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_strex.cc (priority: 13)
-[ 52% 15037/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_strnid.cc (priority: 13)
-[ 52% 15038/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_time.cc (priority: 13)
-[ 52% 15039/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_type.cc (priority: 13)
-[ 52% 15040/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/a_utctm.cc (priority: 13)
-[ 52% 15041/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/asn1_par.cc (priority: 13)
-[ 52% 15042/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/asn_pack.cc (priority: 13)
-[ 52% 15043/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/f_int.cc (priority: 13)
-[ 52% 15044/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/asn1_lib.cc (priority: 13)
-[ 52% 15045/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/f_string.cc (priority: 13)
-[ 52% 15046/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/posix_time.cc (priority: 13)
-[ 52% 15047/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/tasn_enc.cc (priority: 13)
-[ 52% 15048/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/tasn_fre.cc (priority: 13)
-[ 52% 15049/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/tasn_dec.cc (priority: 13)
-[ 52% 15050/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/tasn_typ.cc (priority: 13)
-[ 52% 15051/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/tasn_new.cc (priority: 13)
-[ 52% 15052/28737] //external/boringssl:libcrypto_static clang++ src/crypto/asn1/tasn_utl.cc (priority: 13)
-[ 52% 15053/28737] //external/boringssl:libcrypto_static clang++ src/crypto/base64/base64.cc (priority: 13)
-[ 52% 15054/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bio/bio.cc (priority: 13)
-[ 52% 15055/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bio/bio_mem.cc (priority: 13)
-[ 52% 15056/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bio/errno.cc (priority: 13)
-[ 52% 15057/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bio/connect.cc (priority: 13)
-[ 52% 15058/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bio/fd.cc (priority: 13)
-[ 52% 15059/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bio/file.cc (priority: 13)
-[ 52% 15060/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bio/hexdump.cc (priority: 13)
-[ 52% 15061/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bio/pair.cc (priority: 13)
-[ 52% 15062/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bio/printf.cc (priority: 13)
-[ 52% 15063/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bio/socket.cc (priority: 13)
-[ 52% 15064/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bio/socket_helper.cc (priority: 13)
-[ 52% 15065/28737] //external/boringssl:libcrypto_static clang++ src/crypto/blake2/blake2.cc (priority: 13)
-[ 52% 15066/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bn_extra/bn_asn1.cc (priority: 13)
-[ 52% 15067/28737] //external/boringssl:libcrypto_static clang++ src/crypto/buf/buf.cc (priority: 13)
-[ 52% 15068/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bn_extra/convert.cc (priority: 13)
-[ 52% 15069/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bytestring/ber.cc (priority: 13)
-[ 52% 15070/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bytestring/asn1_compat.cc (priority: 13)
-[ 52% 15071/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bytestring/cbb.cc (priority: 13)
-[ 52% 15072/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bytestring/unicode.cc (priority: 13)
-[ 52% 15073/28737] //external/boringssl:libcrypto_static clang++ src/crypto/bytestring/cbs.cc (priority: 13)
-[ 52% 15074/28737] //external/boringssl:libcrypto_static clang++ src/crypto/chacha/chacha.cc (priority: 13)
-[ 52% 15075/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cipher_extra/derive_key.cc (priority: 13)
-[ 52% 15076/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cipher_extra/cipher_extra.cc (priority: 13)
-[ 52% 15077/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cipher_extra/e_aesctrhmac.cc (priority: 13)
-[ 52% 15078/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cipher_extra/e_aesgcmsiv.cc (priority: 13)
-[ 52% 15079/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cipher_extra/e_chacha20poly1305.cc (priority: 13)
-[ 52% 15080/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cipher_extra/e_des.cc (priority: 13)
-[ 52% 15081/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cipher_extra/e_null.cc (priority: 13)
-[ 52% 15082/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cipher_extra/e_rc2.cc (priority: 13)
-[ 52% 15083/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cipher_extra/e_rc4.cc (priority: 13)
-[ 52% 15084/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cipher_extra/e_tls.cc (priority: 13)
-[ 52% 15085/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cipher_extra/tls_cbc.cc (priority: 13)
-[ 52% 15086/28737] //external/boringssl:libcrypto_static clang++ src/crypto/conf/conf.cc (priority: 13)
-[ 52% 15087/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cpu_aarch64_apple.cc (priority: 13)
-[ 52% 15088/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cpu_aarch64_fuchsia.cc (priority: 13)
-[ 52% 15089/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cpu_aarch64_openbsd.cc (priority: 13)
-[ 52% 15090/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cpu_aarch64_linux.cc (priority: 13)
-[ 52% 15091/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cpu_aarch64_sysreg.cc (priority: 13)
-[ 52% 15092/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cpu_aarch64_win.cc (priority: 13)
-[ 52% 15093/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cpu_arm_freebsd.cc (priority: 13)
-[ 52% 15094/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cpu_intel.cc (priority: 13)
-[ 52% 15095/28737] //external/boringssl:libcrypto_static clang++ src/crypto/cpu_arm_linux.cc (priority: 13)
-[ 52% 15096/28737] //external/boringssl:libcrypto_static clang++ src/crypto/crypto.cc (priority: 13)
-[ 52% 15097/28737] //external/boringssl:libcrypto_static clang++ src/crypto/curve25519/curve25519_64_adx.cc (priority: 13)
-[ 52% 15098/28737] //external/boringssl:libcrypto_static clang++ src/crypto/curve25519/curve25519.cc (priority: 13)
-[ 52% 15099/28737] //external/boringssl:libcrypto_static clang++ src/crypto/curve25519/spake25519.cc (priority: 13)
-[ 52% 15100/28737] //external/boringssl:libcrypto_static clang++ src/crypto/des/des.cc (priority: 13)
-[ 52% 15101/28737] //external/boringssl:libcrypto_static clang++ src/crypto/dh_extra/dh_asn1.cc (priority: 13)
-[ 52% 15102/28737] //external/boringssl:libcrypto_static clang++ src/crypto/dh_extra/params.cc (priority: 13)
-[ 52% 15103/28737] //external/boringssl:libcrypto_static clang++ src/crypto/dsa/dsa.cc (priority: 13)
-[ 52% 15104/28737] //external/boringssl:libcrypto_static clang++ src/crypto/digest_extra/digest_extra.cc (priority: 13)
-[ 52% 15105/28737] //external/boringssl:libcrypto_static clang++ src/crypto/dsa/dsa_asn1.cc (priority: 13)
-[ 52% 15106/28737] //external/boringssl:libcrypto_static clang++ src/crypto/ec_extra/ec_asn1.cc (priority: 13)
-[ 52% 15107/28737] //external/boringssl:libcrypto_static clang++ src/crypto/ec_extra/ec_derive.cc (priority: 13)
-[ 52% 15108/28737] //external/boringssl:libcrypto_static clang++ src/crypto/ec_extra/hash_to_curve.cc (priority: 13)
-[ 52% 15109/28737] //external/boringssl:libcrypto_static clang++ src/crypto/ecdh_extra/ecdh_extra.cc (priority: 13)
-[ 52% 15110/28737] //external/boringssl:libcrypto_static clang++ src/crypto/ecdsa_extra/ecdsa_asn1.cc (priority: 13)
-[ 52% 15111/28737] //external/boringssl:libcrypto_static clang++ src/crypto/engine/engine.cc (priority: 13)
-[ 52% 15112/28737] //external/boringssl:libcrypto_static clang++ src/crypto/err/err.cc (priority: 13)
-[ 52% 15113/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/evp.cc (priority: 13)
-[ 52% 15114/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/evp_asn1.cc (priority: 13)
-[ 52% 15115/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/evp_ctx.cc (priority: 13)
-[ 52% 15116/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/p_dh.cc (priority: 13)
-[ 52% 15117/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/p_dh_asn1.cc (priority: 13)
-[ 52% 15118/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/p_dsa_asn1.cc (priority: 13)
-[ 52% 15119/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/p_ec_asn1.cc (priority: 13)
-[ 52% 15120/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/p_ed25519.cc (priority: 13)
-[ 52% 15121/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/p_ec.cc (priority: 13)
-[ 52% 15122/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/p_ed25519_asn1.cc (priority: 13)
-[ 52% 15123/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/p_hkdf.cc (priority: 13)
-[ 52% 15124/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/p_rsa.cc (priority: 13)
-[ 52% 15125/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/p_rsa_asn1.cc (priority: 13)
-[ 52% 15126/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/p_x25519.cc (priority: 13)
-[ 52% 15127/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/pbkdf.cc (priority: 13)
-[ 52% 15128/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/p_x25519_asn1.cc (priority: 13)
-[ 52% 15129/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/print.cc (priority: 13)
-[ 52% 15130/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/scrypt.cc (priority: 13)
-[ 52% 15131/28737] //external/boringssl:libcrypto_static clang++ src/crypto/evp/sign.cc (priority: 13)
-[ 52% 15132/28737] //external/boringssl:libcrypto_static clang++ src/crypto/fipsmodule/fips_shared_support.cc (priority: 13)
-[ 52% 15133/28737] //external/boringssl:libcrypto_static clang++ src/crypto/ex_data.cc (priority: 13)
-[ 52% 15134/28737] //external/boringssl:libcrypto_static clang++ src/crypto/hpke/hpke.cc (priority: 13)
-[ 52% 15135/28737] //external/boringssl:libcrypto_static clang++ src/crypto/hrss/hrss.cc (priority: 13)
-[ 52% 15136/28737] //external/boringssl:libcrypto_static clang++ src/crypto/kyber/kyber.cc (priority: 13)
-[ 52% 15137/28737] //external/boringssl:libcrypto_static clang++ src/crypto/lhash/lhash.cc (priority: 13)
-[ 52% 15138/28737] //external/boringssl:libcrypto_static clang++ src/crypto/md4/md4.cc (priority: 13)
-[ 52% 15139/28737] //external/boringssl:libcrypto_static clang++ src/crypto/md5/md5.cc (priority: 13)
-[ 52% 15140/28737] //external/boringssl:libcrypto_static clang++ src/crypto/mldsa/mldsa.cc (priority: 13)
-[ 52% 15141/28737] //external/boringssl:libcrypto_static clang++ src/crypto/mem.cc (priority: 13)
-[ 52% 15142/28737] //external/boringssl:libcrypto_static clang++ src/crypto/mlkem/mlkem.cc (priority: 13)
-[ 52% 15143/28737] //external/boringssl:libcrypto_static clang++ src/crypto/obj/obj_xref.cc (priority: 13)
-[ 52% 15144/28737] //external/boringssl:libcrypto_static clang++ src/crypto/obj/obj.cc (priority: 13)
-[ 52% 15145/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pem/pem_all.cc (priority: 13)
-[ 52% 15146/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pem/pem_info.cc (priority: 13)
-[ 52% 15147/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pem/pem_oth.cc (priority: 13)
-[ 52% 15148/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pem/pem_pk8.cc (priority: 13)
-[ 52% 15149/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pem/pem_pkey.cc (priority: 13)
-[ 52% 15150/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pem/pem_lib.cc (priority: 13)
-[ 52% 15151/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pem/pem_x509.cc (priority: 13)
-[ 52% 15152/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pkcs7/pkcs7.cc (priority: 13)
-[ 52% 15153/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pem/pem_xaux.cc (priority: 13)
-[ 52% 15154/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pkcs7/pkcs7_x509.cc (priority: 13)
-[ 52% 15155/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pkcs8/p5_pbev2.cc (priority: 13)
-[ 52% 15156/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pkcs8/pkcs8.cc (priority: 13)
-[ 52% 15157/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pkcs8/pkcs8_x509.cc (priority: 13)
-[ 52% 15158/28737] //external/boringssl:libcrypto_static clang++ src/crypto/poly1305/poly1305.cc (priority: 13)
-[ 52% 15159/28737] //external/boringssl:libcrypto_static clang++ src/crypto/poly1305/poly1305_arm.cc (priority: 13)
-[ 52% 15160/28737] //external/boringssl:libcrypto_static clang++ src/crypto/poly1305/poly1305_vec.cc (priority: 13)
-[ 52% 15161/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rand_extra/deterministic.cc (priority: 13)
-[ 52% 15162/28737] //external/boringssl:libcrypto_static clang++ src/crypto/pool/pool.cc (priority: 13)
-[ 52% 15163/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rand_extra/fork_detect.cc (priority: 13)
-[ 52% 15164/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rand_extra/forkunsafe.cc (priority: 13)
-[ 52% 15165/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rand_extra/getentropy.cc (priority: 13)
-[ 52% 15166/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rand_extra/ios.cc (priority: 13)
-[ 52% 15167/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rand_extra/rand_extra.cc (priority: 13)
-[ 52% 15168/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rand_extra/trusty.cc (priority: 13)
-[ 52% 15169/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rand_extra/passive.cc (priority: 13)
-[ 52% 15170/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rand_extra/urandom.cc (priority: 13)
-[ 52% 15171/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rand_extra/windows.cc (priority: 13)
-[ 52% 15172/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rc4/rc4.cc (priority: 13)
-[ 52% 15173/28737] //external/boringssl:libcrypto_static clang++ src/crypto/refcount.cc (priority: 13)
-[ 52% 15174/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rsa_extra/rsa_asn1.cc (priority: 13)
-[ 52% 15175/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rsa_extra/rsa_extra.cc (priority: 13)
-[ 52% 15176/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rsa_extra/rsa_crypt.cc (priority: 13)
-[ 52% 15177/28737] //external/boringssl:libcrypto_static clang++ src/crypto/rsa_extra/rsa_print.cc (priority: 13)
-[ 52% 15178/28737] //external/boringssl:libcrypto_static clang++ src/crypto/sha/sha1.cc (priority: 13)
-[ 52% 15179/28737] //external/boringssl:libcrypto_static clang++ src/crypto/sha/sha256.cc (priority: 13)
-[ 52% 15180/28737] //external/boringssl:libcrypto_static clang++ src/crypto/sha/sha512.cc (priority: 13)
-[ 52% 15181/28737] //external/boringssl:libcrypto_static clang++ src/crypto/slhdsa/slhdsa.cc (priority: 13)
-[ 52% 15182/28737] //external/boringssl:libcrypto_static clang++ src/crypto/siphash/siphash.cc (priority: 13)
-[ 52% 15183/28737] //external/boringssl:libcrypto_static clang++ src/crypto/stack/stack.cc (priority: 13)
-[ 52% 15184/28737] //external/boringssl:libcrypto_static clang++ src/crypto/spake2plus/spake2plus.cc (priority: 13)
-[ 52% 15185/28737] //external/boringssl:libcrypto_static clang++ src/crypto/thread.cc (priority: 13)
-[ 52% 15186/28737] //external/boringssl:libcrypto_static clang++ src/crypto/thread_none.cc (priority: 13)
-[ 52% 15187/28737] //external/boringssl:libcrypto_static clang++ src/crypto/thread_pthread.cc (priority: 13)
-[ 52% 15188/28737] //external/boringssl:libcrypto_static clang++ src/crypto/thread_win.cc (priority: 13)
-[ 52% 15189/28737] //external/boringssl:libcrypto_static clang++ src/crypto/trust_token/pmbtoken.cc (priority: 13)
-[ 52% 15190/28737] //external/boringssl:libcrypto_static clang++ src/crypto/trust_token/trust_token.cc (priority: 13)
-[ 52% 15191/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/a_digest.cc (priority: 13)
-[ 52% 15192/28737] //external/boringssl:libcrypto_static clang++ src/crypto/trust_token/voprf.cc (priority: 13)
-[ 52% 15193/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/a_sign.cc (priority: 13)
-[ 52% 15194/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/a_verify.cc (priority: 13)
-[ 52% 15195/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/algorithm.cc (priority: 13)
-[ 52% 15196/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/asn1_gen.cc (priority: 13)
-[ 52% 15197/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/by_dir.cc (priority: 13)
-[ 52% 15198/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/i2d_pr.cc (priority: 13)
-[ 52% 15199/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/name_print.cc (priority: 13)
-[ 52% 15200/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/by_file.cc (priority: 13)
-[ 52% 15201/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/rsa_pss.cc (priority: 13)
-[ 52% 15202/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/policy.cc (priority: 13)
-[ 52% 15203/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/t_crl.cc (priority: 13)
-[ 52% 15204/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/t_req.cc (priority: 13)
-[ 52% 15205/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/t_x509.cc (priority: 13)
-[ 52% 15206/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/t_x509a.cc (priority: 13)
-[ 52% 15207/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_akey.cc (priority: 13)
-[ 52% 15208/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_akeya.cc (priority: 13)
-[ 52% 15209/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_alt.cc (priority: 13)
-[ 52% 15210/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_bcons.cc (priority: 13)
-[ 52% 15211/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_bitst.cc (priority: 13)
-[ 52% 15212/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_conf.cc (priority: 13)
-[ 52% 15213/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_cpols.cc (priority: 13)
-[ 52% 15214/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_crld.cc (priority: 13)
-[ 52% 15215/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_enum.cc (priority: 13)
-[ 52% 15216/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_extku.cc (priority: 13)
-[ 52% 15217/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_genn.cc (priority: 13)
-[ 52% 15218/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_ia5.cc (priority: 13)
-[ 52% 15219/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_info.cc (priority: 13)
-[ 52% 15220/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_int.cc (priority: 13)
-[ 52% 15221/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_lib.cc (priority: 13)
-[ 52% 15222/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_ncons.cc (priority: 13)
-[ 52% 15223/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_ocsp.cc (priority: 13)
-[ 52% 15224/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_pcons.cc (priority: 13)
-[ 52% 15225/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_pmaps.cc (priority: 13)
-[ 52% 15226/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_prn.cc (priority: 13)
-[ 52% 15227/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_purp.cc (priority: 13)
-[ 52% 15228/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_skey.cc (priority: 13)
-[ 52% 15229/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/x509.cc (priority: 13)
-[ 52% 15230/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/v3_utl.cc (priority: 13)
-[ 53% 15231/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/x509_att.cc (priority: 13)
-[ 53% 15232/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/x509_d2.cc (priority: 13)
-[ 53% 15233/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/x509_def.cc (priority: 13)
-[ 53% 15234/28737] //external/boringssl:libcrypto_static clang++ src/crypto/x509/x509_cmp.cc (priority: 13)
+[ 54% 15620/28737] //external/gptfdisk:libgptf clang++ guid.cc (priority: 13)
+[ 54% 15621/28737] //external/gptfdisk:libgptf clang++ gptpart.cc (priority: 13)
+[ 54% 15622/28737] //external/gptfdisk:libgptf clang++ mbrpart.cc (priority: 13)
+[ 54% 15623/28737] //external/gptfdisk:libgptf clang++ basicmbr.cc (priority: 13)
+[ 54% 15624/28737] //external/gptfdisk:libgptf clang++ mbr.cc (priority: 13)
+[ 54% 15625/28737] //external/gptfdisk:libgptf clang++ gpt.cc (priority: 13)
+[ 54% 15626/28737] //external/gptfdisk:libgptf clang++ bsd.cc (priority: 13)
+[ 54% 15627/28737] //external/gptfdisk:libgptf clang++ parttypes.cc (priority: 13)
+[ 54% 15628/28737] //external/gptfdisk:libgptf clang++ attributes.cc (priority: 13)
+[ 54% 15629/28737] //external/gptfdisk:libgptf clang++ android_popt.cc (priority: 13)
+[ 54% 15630/28737] //external/gptfdisk:libgptf clang++ diskio.cc (priority: 13)
+[ 54% 15631/28737] //system/gsid:libgsi strip libgsi.so (priority: 13)
+[ 54% 15632/28737] //external/gptfdisk:libgptf clang++ diskio-unix.cc (priority: 13)
+[ 54% 15633/28737] //system/gsid:libgsi clang++ libgsi.cpp (priority: 13)
+[ 54% 15634/28737] //system/gsid:libgsi strip libgsi.so (priority: 13)
+[ 54% 15635/28737] //system/gsid:libgsi clang++ libgsi.cpp [arm] (priority: 13)
+[ 54% 15636/28737] //bootable/recovery/gui2:libgui2 clang++ console/messages.cpp (priority: 13)
+[ 54% 15637/28737] //bootable/recovery/gui2:libgui2 clang++ app/gui2_loop.cpp (priority: 13)
+[ 54% 15638/28737] //bootable/recovery/gui2:libgui2 clang++ app/gui2_lifecycle.cpp (priority: 13)
+[ 54% 15639/28737] //bootable/recovery/gui2:libgui2 clang++ app/screen_actions.cpp (priority: 13)
+[ 54% 15640/28737] //bootable/recovery/gui2:libgui2 clang++ components/icon.cpp (priority: 13)
+[ 54% 15641/28737] //bootable/recovery/gui2:libgui2 clang++ components/icon_card.cpp (priority: 13)
+[ 54% 15642/28737] //bootable/recovery/gui2:libgui2 clang++ components/choice_card.cpp (priority: 13)
+[ 54% 15643/28737] //bootable/recovery/gui2:libgui2 clang++ components/apply_button.cpp (priority: 13)
+[ 54% 15644/28737] //bootable/recovery/gui2:libgui2 clang++ components/slider_card.cpp (priority: 13)
+[ 54% 15645/28737] //bootable/recovery/gui2:libgui2 clang++ components/check_row.cpp (priority: 13)
+[ 54% 15646/28737] //bootable/recovery/gui2:libgui2 clang++ components/pattern_lock.cpp (priority: 13)
+[ 54% 15647/28737] //bootable/recovery/gui2:libgui2 clang++ components/keyboard.cpp (priority: 13)
+bootable/recovery/gui2/components/keyboard.cpp:801:34: warning: 'lv_obj_has_flag' is deprecated: Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj). [-Wdeprecated-declarations]
+  801 |   while (scroller != nullptr && !lv_obj_has_flag(scroller, LV_OBJ_FLAG_SCROLLABLE))
+      |                                  ^
+external/lvgl/include/lvgl/core/lv_obj.h:544:1: note: 'lv_obj_has_flag' has been explicitly marked deprecated here
+  544 | LV_DEPRECATED("Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj).")
+      | ^
+external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
+  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
+      |                                           ^
+1 warning generated.
+[ 54% 15648/28737] //bootable/recovery/gui2:libgui2 clang++ components/tab_bar.cpp (priority: 13)
+[ 54% 15649/28737] //bootable/recovery/gui2:libgui2 clang++ components/quick_action_button.cpp (priority: 13)
+[ 54% 15650/28737] //bootable/recovery/gui2:libgui2 clang++ components/setting_card.cpp (priority: 13)
+[ 54% 15651/28737] //bootable/recovery/gui2:libgui2 clang++ components/section_label.cpp (priority: 13)
+[ 54% 15652/28737] //bootable/recovery/gui2:libgui2 clang++ components/option_card.cpp (priority: 13)
+[ 54% 15653/28737] //bootable/recovery/gui2:libgui2 clang++ components/tip_card.cpp (priority: 13)
+[ 54% 15654/28737] //bootable/recovery/gui2:libgui2 clang++ components/flat_button.cpp (priority: 13)
+[ 54% 15655/28737] //bootable/recovery/gui2:libgui2 clang++ components/slider.cpp (priority: 13)
+[ 54% 15656/28737] //bootable/recovery/gui2:libgui2 clang++ components/swipe_slider.cpp (priority: 13)
+[ 54% 15657/28737] //bootable/recovery/gui2:libgui2 clang++ core/ui_helpers.cpp (priority: 13)
+bootable/recovery/gui2/core/ui_helpers.cpp:57:3: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
+   57 |   lv_obj_add_flag(body, LV_OBJ_FLAG_USER_1);
+      |   ^
+external/lvgl/include/lvgl/core/lv_obj.h:238:1: note: 'lv_obj_add_flag' has been explicitly marked deprecated here
+  238 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true).")
+      | ^
+external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
+  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
+      |                                           ^
+bootable/recovery/gui2/core/ui_helpers.cpp:69:7: warning: 'lv_obj_has_flag' is deprecated: Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj). [-Wdeprecated-declarations]
+   69 |   if (lv_obj_has_flag(root, LV_OBJ_FLAG_USER_1)) {
+      |       ^
+external/lvgl/include/lvgl/core/lv_obj.h:544:1: note: 'lv_obj_has_flag' has been explicitly marked deprecated here
+  544 | LV_DEPRECATED("Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj).")
+      | ^
+external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
+  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
+      |                                           ^
+bootable/recovery/gui2/core/ui_helpers.cpp:77:13: warning: 'lv_obj_has_flag' is deprecated: Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj). [-Wdeprecated-declarations]
+   77 |         if (lv_obj_has_flag(child, LV_OBJ_FLAG_HIDDEN)) continue;
+      |             ^
+external/lvgl/include/lvgl/core/lv_obj.h:544:1: note: 'lv_obj_has_flag' has been explicitly marked deprecated here
+  544 | LV_DEPRECATED("Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj).")
+      | ^
+external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
+  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
+      |                                           ^
+bootable/recovery/gui2/core/ui_helpers.cpp:83:14: warning: 'lv_obj_has_flag' is deprecated: Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj). [-Wdeprecated-declarations]
+   83 |         if (!lv_obj_has_flag(child, LV_OBJ_FLAG_HIDDEN)) lv_obj_set_height(child, tallest);
+      |              ^
+external/lvgl/include/lvgl/core/lv_obj.h:544:1: note: 'lv_obj_has_flag' has been explicitly marked deprecated here
+  544 | LV_DEPRECATED("Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj).")
+      | ^
+external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
+  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
+      |                                           ^
+4 warnings generated.
+[ 54% 15658/28737] //bootable/recovery/gui2:libgui2 clang++ core/ui_metrics.cpp (priority: 13)
+[ 54% 15659/28737] //bootable/recovery/gui2:libgui2 clang++ core/ui_event_guard.cpp (priority: 13)
+[ 54% 15660/28737] //bootable/recovery/gui2:libgui2 clang++ core/wheel_scroll.cpp (priority: 13)
+[ 54% 15661/28737] //bootable/recovery/gui2:libgui2 clang++ gui2_svg_cache.cpp (priority: 13)
+[ 54% 15662/28737] //bootable/recovery/gui2:libgui2 clang++ backend/rgb_to_i420.cpp (priority: 13)
+[ 54% 15663/28737] //bootable/recovery/gui2:libgui2 clang++ gui2.cpp (priority: 13)
+bootable/recovery/gui2/gui2.cpp:1862:5: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
+ 1862 |     lv_obj_add_flag(page_state.file_input_error, LV_OBJ_FLAG_HIDDEN);
+      |     ^
+external/lvgl/include/lvgl/core/lv_obj.h:238:1: note: 'lv_obj_add_flag' has been explicitly marked deprecated here
+  238 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true).")
+      | ^
+external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
+  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
+      |                                           ^
+bootable/recovery/gui2/gui2.cpp:1886:3: warning: 'lv_obj_remove_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false). [-Wdeprecated-declarations]
+ 1886 |   lv_obj_remove_flag(page_state.file_input_error, LV_OBJ_FLAG_HIDDEN);
+      |   ^
+external/lvgl/include/lvgl/core/lv_obj.h:247:1: note: 'lv_obj_remove_flag' has been explicitly marked deprecated here
+  247 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false).")
+      | ^
+external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
+  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
+      |                                           ^
+2 warnings generated.
+[ 54% 15664/28737] //bootable/recovery/gui2:libgui2 clang++ backend/webm_vp8.cpp (priority: 13)
+[ 54% 15665/28737] //bootable/recovery/gui2:libgui2 clang++ backend/status_backend.cpp (priority: 13)
+[ 54% 15666/28737] //bootable/recovery/gui2:libgui2 clang++ i18n/en.cpp (priority: 13)
+[ 54% 15667/28737] //bootable/recovery/gui2:libgui2 clang++ i18n/i18n.cpp (priority: 13)
+[ 54% 15668/28737] //bootable/recovery/gui2:libgui2 clang++ i18n/ru.cpp (priority: 13)
+[ 54% 15669/28737] //bootable/recovery/gui2:libgui2 clang++ i18n/zh_cn.cpp (priority: 13)
+[ 54% 15670/28737] //bootable/recovery/gui2:libgui2 clang++ i18n/zh_tw.cpp (priority: 13)
+[ 54% 15671/28737] //bootable/recovery/gui2:libgui2 clang++ theme/font_manager.cpp (priority: 13)
+[ 54% 15672/28737] //bootable/recovery/gui2:libgui2 clang++ gui2_display.cpp (priority: 13)
+[ 54% 15673/28737] //bootable/recovery/gui2:libgui2 clang++ pages/action_definitions.cpp (priority: 13)
+[ 54% 15674/28737] //bootable/recovery/gui2:libgui2 clang++ gui2_input.cpp (priority: 13)
+[ 54% 15675/28737] //bootable/recovery/gui2:libgui2 clang++ pages/action_page.cpp (priority: 13)
+[ 54% 15676/28737] //bootable/recovery/gui2:libgui2 clang++ pages/advanced_page.cpp (priority: 13)
+[ 54% 15677/28737] //bootable/recovery/gui2:libgui2 clang++ pages/console_page.cpp (priority: 13)
+[ 54% 15678/28737] //bootable/recovery/gui2:libgui2 clang++ pages/export_log_page.cpp (priority: 13)
+[ 54% 15679/28737] //bootable/recovery/gui2:libgui2 clang++ pages/home_page.cpp (priority: 13)
+[ 54% 15680/28737] //bootable/recovery/gui2:libgui2 clang++ pages/hardware_page.cpp (priority: 13)
+[ 54% 15681/28737] //bootable/recovery/gui2:libgui2 clang++ pages/page_router.cpp (priority: 13)
+[ 54% 15682/28737] //bootable/recovery/gui2:libgui2 clang++ pages/language_page.cpp (priority: 13)
+[ 54% 15683/28737] //bootable/recovery/gui2:libgui2 clang++ pages/reboot_page.cpp (priority: 13)
+[ 54% 15684/28737] //bootable/recovery/gui2:libgui2 clang++ pages/general_settings_page.cpp (priority: 13)
+[ 54% 15685/28737] //bootable/recovery/gui2:libgui2 clang++ pages/select_storage_page.cpp (priority: 13)
+[ 54% 15686/28737] //bootable/recovery/gui2:libgui2 clang++ pages/file_actions_page.cpp (priority: 13)
+[ 54% 15687/28737] //bootable/recovery/gui2:libgui2 clang++ pages/file_input_page.cpp (priority: 13)
+bootable/recovery/gui2/pages/file_input_page.cpp:91:5: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
+   91 |     lv_obj_add_flag(view.submit, LV_OBJ_FLAG_STATE_TRICKLE);
+      |     ^
+external/lvgl/include/lvgl/core/lv_obj.h:238:1: note: 'lv_obj_add_flag' has been explicitly marked deprecated here
+  238 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true).")
+      | ^
+external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
+  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
+      |                                           ^
+bootable/recovery/gui2/pages/file_input_page.cpp:96:5: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
+   96 |     lv_obj_add_flag(view.error, LV_OBJ_FLAG_HIDDEN);
+      |     ^
+external/lvgl/include/lvgl/core/lv_obj.h:238:1: note: 'lv_obj_add_flag' has been explicitly marked deprecated here
+  238 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true).")
+      | ^
+external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
+  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
+      |                                           ^
+2 warnings generated.
+[ 54% 15688/28737] //bootable/recovery/gui2:libgui2 clang++ pages/install_confirm_page.cpp (priority: 13)
+[ 54% 15689/28737] //bootable/recovery/gui2:libgui2 clang++ pages/file_manager_page.cpp (priority: 13)
+bootable/recovery/gui2/pages/file_manager_page.cpp:66:3: warning: 'lv_obj_remove_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false). [-Wdeprecated-declarations]
+   66 |   lv_obj_remove_flag(holder, LV_OBJ_FLAG_CLICKABLE);
+      |   ^
+external/lvgl/include/lvgl/core/lv_obj.h:247:1: note: 'lv_obj_remove_flag' has been explicitly marked deprecated here
+  247 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false).")
+      | ^
+external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
+  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
+      |                                           ^
+bootable/recovery/gui2/pages/file_manager_page.cpp:177:3: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
+  177 |   lv_obj_add_flag(lv_obj_get_parent(button), LV_OBJ_FLAG_HIDDEN);
+      |   ^
+external/lvgl/include/lvgl/core/lv_obj.h:238:1: note: 'lv_obj_add_flag' has been explicitly marked deprecated here
+  238 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true).")
+      | ^
+external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
+  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
+      |                                           ^
+bootable/recovery/gui2/pages/file_manager_page.cpp:753:3: warning: 'lv_obj_remove_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false). [-Wdeprecated-declarations]
+  753 |   lv_obj_remove_flag(backdrop, LV_OBJ_FLAG_CLICKABLE);
+      |   ^
+external/lvgl/include/lvgl/core/lv_obj.h:247:1: note: 'lv_obj_remove_flag' has been explicitly marked deprecated here
+  247 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false).")
+      | ^
+external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
+  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
+      |                                           ^
+3 warnings generated.
+[ 54% 15690/28737] //bootable/recovery/gui2:libgui2 clang++ pages/terminal_page.cpp (priority: 13)
+[ 54% 15691/28737] //bootable/recovery/gui2:libgui2 clang++ pages/wifi_page.cpp (priority: 13)
+[ 54% 15692/28737] //bootable/recovery/gui2:libgui2 clang++ pages/system_read_only_page.cpp (priority: 13)
+[ 54% 15693/28737] //bootable/recovery/gui2:libgui2 clang++ pages/sideload_page.cpp (priority: 13)
+[ 54% 15694/28737] //bootable/recovery/gui2:libgui2 clang++ pages/fastbootd_page.cpp (priority: 13)
+[ 54% 15695/28737] //bootable/recovery/gui2:libgui2 clang++ pages/tool_pages.cpp (priority: 13)
+[ 54% 15696/28737] //bootable/recovery/gui2:libgui2 clang++ pages/settings_page.cpp (priority: 13)
+[ 54% 15697/28737] //bootable/recovery/gui2:libgui2 clang++ pages/backup_page.cpp (priority: 13)
+[ 54% 15698/28737] //bootable/recovery/gui2:libgui2 clang++ pages/decrypt_page.cpp (priority: 13)
+[ 54% 15699/28737] //bootable/recovery/gui2:libgui2 clang++ pages/mount_page.cpp (priority: 13)
+[ 54% 15700/28737] //bootable/recovery/gui2:libgui2 clang++ pages/wipe_page.cpp (priority: 13)
+[ 54% 15701/28737] //bootable/recovery/gui2:libgui2 clang++ pages/progress_page.cpp (priority: 13)
+[ 54% 15702/28737] //bootable/recovery/gui2:libgui2 clang++ pages/restore_page.cpp (priority: 13)
+[ 54% 15703/28737] //bootable/recovery/gui2:libgui2 clang++ pages/timezone_page.cpp (priority: 13)
+[ 54% 15704/28737] //bootable/recovery/gui2:libgui2 clang++ pages/timezone_logic.cpp (priority: 13)
+[ 54% 15705/28737] //bootable/recovery/gui2:libgui2 clang++ shell/page_scaffold.cpp (priority: 13)
+[ 54% 15706/28737] //bootable/recovery/gui2:libgui2 clang++ shell/quick_panel.cpp (priority: 13)
+[ 54% 15707/28737] //bootable/recovery/gui2:libgui2 clang++ shell/confirm_dialog.cpp (priority: 13)
+[ 54% 15708/28737] //bootable/recovery/gui2:libgui2 clang++ shell/quick_panel_controller.cpp (priority: 13)
+[ 54% 15709/28737] //bootable/recovery/gui2:libgui2 clang++ shell/bottom_navigation.cpp (priority: 13)
+[ 54% 15710/28737] //bootable/recovery/gui2:libgui2 clang++ shell/gui_shell_base.cpp (priority: 13)
+[ 54% 15711/28737] //bootable/recovery/gui2:libgui2 clang++ shell/navigation_fade.cpp (priority: 13)
+[ 54% 15712/28737] //bootable/recovery/gui2:libgui2 clang++ shell/mouse_cursor.cpp (priority: 13)
+[ 54% 15713/28737] //bootable/recovery/gui2:libgui2 clang++ shell/page_host.cpp (priority: 13)
+[ 54% 15714/28737] //bootable/recovery/gui2:libgui2 clang++ shell/status_bar.cpp (priority: 13)
+[ 54% 15715/28737] //bootable/recovery/gui2:libgui2 clang++ shell/screen_feedback.cpp (priority: 13)
+[ 54% 15716/28737] //bootable/recovery/gui2:libgui2 clang++ shell/status_bar_controller.cpp (priority: 13)
+[ 54% 15717/28737] //bootable/recovery/gui2:libgui2 clang++ shell/screen_lock.cpp (priority: 13)
+[ 54% 15718/28737] //hardware/libhardware:libhardware generate toc libhardware.so (priority: 13)
+[ 54% 15719/28737] //hardware/libhardware_legacy:libhardware_legacy strip libhardware_legacy.so (priority: 13)
+[ 54% 15720/28737] //bootable/recovery/gui2:libgui2 clang++ shell/splash.cpp (priority: 13)
+[ 54% 15721/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 13)
+[ 54% 15722/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 13)
+[ 54% 15723/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 13)
+[ 54% 15724/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 13)
+[ 54% 15725/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 13)
+[ 54% 15726/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 13)
+[ 54% 15727/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 13)
+[ 54% 15728/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 13)
+[ 54% 15729/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 13)
+[ 54% 15730/28737] //system/core/healthd:libhealthd_charger clang++ healthd_mode_charger_hidl.cpp (priority: 13)
+[ 54% 15731/28737] //system/core/healthd:libhealthd_charger_nops clang++ healthd_mode_charger_nops.cpp (priority: 13)
+[ 54% 15732/28737] //system/core/healthd:libhealthd_charger_ui clang++ healthd_mode_charger.cpp (priority: 13)
+[ 54% 15733/28737] //system/core/healthd:libhealthd_charger_ui clang++ AnimationParser.cpp (priority: 13)
+[ 54% 15734/28737] //system/core/healthd:libhealthd_draw clang++ healthd_draw.cpp (priority: 13)
+[ 54% 15735/28737] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp (priority: 13)
+[ 54% 15736/28737] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 13)
+[ 54% 15737/28737] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 13)
+[ 54% 15738/28737] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 13)
+[ 54% 15739/28737] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 13)
+[ 54% 15740/28737] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 13)
+[ 54% 15741/28737] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 13)
+[ 54% 15742/28737] //system/tools/hidl/utils:libhidl-gen-utils clang++ FQName.cpp (priority: 13)
+[ 54% 15743/28737] //system/tools/hidl/utils:libhidl-gen-utils clang++ FqInstance.cpp (priority: 13)
+[ 54% 15744/28737] //bionic/libc:libicu4x_bionic rustc bionic/icu4x.rs (priority: 13)
+[ 54% 15745/28737] //external/icu/icu4c/source/i18n:libicui18n generate toc libicui18n.so (priority: 13)
+[ 54% 15746/28737] //system/incremental_delivery/incfs:libincfs strip libincfs.so (priority: 13)
+[ 54% 15747/28737] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IIncrementalServiceConnector.cpp (priority: 13)
+[ 54% 15748/28737] //hardware/interfaces/health/utils/libhealthshim:libhealthshim clang++ shim.cpp (priority: 13)
+hardware/interfaces/health/utils/libhealthshim/shim.cpp:224:67: warning: parameter 'in_value' set but not used [-Wunused-but-set-parameter]
+  224 | ScopedAStatus HealthShim::setChargingPolicy(BatteryChargingPolicy in_value) {
+      |                                                                   ^
+1 warning generated.
+[ 54% 15749/28737] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IncrementalFileSystemControlParcel.cpp (priority: 13)
+[ 54% 15750/28737] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IIncrementalServiceConnector.cpp (priority: 13)
+[ 54% 15751/28737] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IncrementalFileSystemControlParcel.cpp (priority: 13)
+[ 54% 15752/28737] //system/core/init:libinit clang++ action.cpp (priority: 13)
 == out/error.log
