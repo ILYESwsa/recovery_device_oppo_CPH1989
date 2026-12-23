@@ -1,42 +1,10 @@
-== Wed Dec 23 09:57:47 UTC 2026 run=51276568605 sha=12fcf97b10a12a13a486ff6cb5f0b241c027ba0c
+== Wed Dec 23 09:58:13 UTC 2026 run=51276568605 sha=12fcf97b10a12a13a486ff6cb5f0b241c027ba0c
                total        used        free      shared  buff/cache   available
-Mem:           15988        5905         216          32        9867        9704
-Swap:          28671         182       28489
-/dev/root       146G  117G   30G  80% /
+Mem:           15988         573        5355          32       10060       15034
+Swap:          28671         173       28498
+/dev/root       146G  117G   29G  81% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 99% 28459/28737] target Prebuilt: product_service_contexts.recovery (out/target/product/CPH1989/obj/ETC/product_service_contexts.recovery_intermediates/product_service_contexts.recovery) (priority: 7)
-[ 99% 28460/28737] target Prebuilt: system_ext_file_contexts.recovery (out/target/product/CPH1989/obj/ETC/system_ext_file_contexts.recovery_intermediates/system_ext_file_contexts.recovery) (priority: 7)
-[ 99% 28461/28737] target Prebuilt: system_ext_property_contexts.recovery (out/target/product/CPH1989/obj/ETC/system_ext_property_contexts.recovery_intermediates/system_ext_property_contexts.recovery) (priority: 7)
-[ 99% 28462/28737] target Prebuilt: system_ext_service_contexts.recovery (out/target/product/CPH1989/obj/ETC/system_ext_service_contexts.recovery_intermediates/system_ext_service_contexts.recovery) (priority: 7)
-[ 99% 28463/28737] target Prebuilt: vendor_file_contexts.recovery (out/target/product/CPH1989/obj/ETC/vendor_file_contexts.recovery_intermediates/vendor_file_contexts.recovery) (priority: 7)
-[ 99% 28464/28737] target Prebuilt: vendor_property_contexts.recovery (out/target/product/CPH1989/obj/ETC/vendor_property_contexts.recovery_intermediates/vendor_property_contexts.recovery) (priority: 7)
-[ 99% 28465/28737] Copy: out/target/product/CPH1989/obj/ETC/init.environ.rc_intermediates/init.environ.rc (priority: 7)
-[ 99% 28466/28737] target Prebuilt: cgroups.recovery.json (out/target/product/CPH1989/obj/ETC/cgroups.recovery.json_intermediates/cgroups.recovery.json) (priority: 7)
-[ 99% 28467/28737] target Prebuilt: charger.recovery (out/target/product/CPH1989/obj/EXECUTABLES/charger.recovery_intermediates/charger) (priority: 7)
-[ 99% 28468/28737] Install: out/target/product/CPH1989/recovery/root/system/bin/toolbox (priority: 7)
-[ 99% 28469/28737] Install: out/target/product/CPH1989/recovery/root/system/bin/ziptool (priority: 7)
-[ 99% 28470/28737] target Prebuilt: watchdogd.recovery (out/target/product/CPH1989/obj/EXECUTABLES/watchdogd.recovery_intermediates/watchdogd) (priority: 7)
-[ 99% 28471/28737] target Prebuilt: ld.config.recovery.txt (out/target/product/CPH1989/obj/ETC/ld.config.recovery.txt_intermediates/ld.config.recovery.txt) (priority: 7)
-[ 99% 28472/28737] Installed file list: out/target/product/CPH1989/installed-files-ramdisk.txt (priority: 7)
-[ 99% 28473/28737] build out/target/product/CPH1989/system/etc/event-log-tags (priority: 7)
-[ 99% 28474/28737] Building out/target/product/CPH1989/vendor/build.prop (priority: 7)
-[ 99% 28475/28737] //system/sepolicy:sepolicy.recovery Compiling cil files for sepolicy.recovery [common] (priority: 8)
-[ 99% 28476/28737] target Prebuilt: sepolicy.recovery (out/target/product/CPH1989/obj/ETC/sepolicy.recovery_intermediates/sepolicy.recovery) (priority: 7)
-[ 99% 28477/28737] //packages/modules/adb:adbd link adbd [linux_glibc] (priority: 7)
-[ 99% 28478/28737] //external/avb:avbtool Precompile the python sources of avbtool [linux_glibc] (priority: 7)
-[ 99% 28479/28737] //system/extras/verity/fec:fec link fec32 [linux_glibc x86] (priority: 7)
-[ 99% 28480/28737] //system/extras/verity/fec:fec link fec [linux_glibc] (priority: 7)
-[ 99% 28481/28737] //system/tools/mkbootimg:mkbootimg python library archive [linux_glibc] (priority: 7)
-[ 99% 28482/28737] Install: out/host/linux-x86/lib/libc++.so (priority: 6)
-[ 99% 28483/28737] Symlink: out/target/product/CPH1989/recovery/root/system/bin/linker_asan64 (priority: 6)
-[ 99% 28484/28737] Symlink: out/target/product/CPH1989/recovery/root/system/bin/linker_hwasan64 (priority: 6)
-[ 99% 28485/28737] Install: out/target/product/CPH1989/recovery/root/system/bin/recovery (priority: 6)
-[ 99% 28486/28737] host Prebuilt: fec (out/host/linux-x86/obj/EXECUTABLES/fec_intermediates/fec) (priority: 6)
-[ 99% 28487/28737] host Prebuilt: fec_32 (out/host/linux-x86/obj32/EXECUTABLES/fec_intermediates/fec32) (priority: 6)
-[ 99% 28488/28737] Install: out/target/product/CPH1989/recovery/root/system/etc/security/otacerts.zip (priority: 6)
-[ 99% 28489/28737] Install: out/target/product/CPH1989/recovery/root/system/bin/sh (priority: 6)
-[ 99% 28490/28737] Symlink: out/target/product/CPH1989/recovery/root/system/bin/[ (priority: 6)
 [ 99% 28491/28737] Symlink: out/target/product/CPH1989/recovery/root/system/bin/acpi (priority: 6)
 [ 99% 28492/28737] Symlink: out/target/product/CPH1989/recovery/root/system/bin/base64 (priority: 6)
 [ 99% 28493/28737] Symlink: out/target/product/CPH1989/recovery/root/system/bin/basename (priority: 6)
@@ -255,4 +223,36 @@ Swap:          28671         182       28489
 [ 99% 28706/28737] Target ramdisk: out/target/product/CPH1989/ramdisk.img (priority: 6)
 [ 99% 28707/28737] Copy: out/target/product/CPH1989/recovery/root/system/etc/event-log-tags (priority: 6)
 [ 99% 28708/28737] Target recovery buildinfo: out/target/product/CPH1989/recovery/root/prop.default (priority: 6)
+[ 99% 28709/28737] //packages/modules/adb:adbd link adbd [apex31] (priority: 7)
+[ 99% 28710/28737] Copy symbols with mapping: out/target/product/CPH1989/symbols/apex/com.android.adbd/bin/adbd (priority: 6)
+[ 99% 28711/28737] //packages/modules/adb:adbd strip adbd [apex31] (priority: 6)
+[ 99% 28712/28737] //packages/modules/adb:adbd inject version symbol [linux_glibc] (priority: 6)
+[ 99% 28713/28737] //external/avb:avbtool embedded python archive [linux_glibc] (priority: 6)
+[ 99% 28714/28737] //system/tools/mkbootimg:mkbootimg Precompile the python sources of mkbootimg [linux_glibc] (priority: 6)
+[ 99% 28715/28737] Install: out/host/linux-x86/bin/fec (priority: 5)
+[ 99% 28716/28737] Install: out/host/linux-x86/bin/fec32 (priority: 5)
+[ 99% 28717/28737] host Prebuilt: avbtool (out/host/linux-x86/obj/EXECUTABLES/avbtool_intermediates/avbtool) (priority: 5)
+[ 99% 28718/28737] host Prebuilt: libadbd_auth (out/host/linux-x86/obj/SHARED_LIBRARIES/libadbd_auth_intermediates/libadbd_auth.so) (priority: 5)
+[ 99% 28719/28737] target Prebuilt: adbd.com.android.adbd (out/target/product/CPH1989/obj/EXECUTABLES/adbd.com.android.adbd_intermediates/adbd) (priority: 5)
+[ 99% 28720/28737] host Prebuilt: libadbd_fs (out/host/linux-x86/obj/SHARED_LIBRARIES/libadbd_fs_intermediates/libadbd_fs.so) (priority: 5)
+[ 99% 28721/28737] //packages/modules/adb:adbd strip adbd [linux_glibc] (priority: 5)
+[ 99% 28722/28737] //system/tools/mkbootimg:mkbootimg embedded python archive [linux_glibc] (priority: 5)
+[ 99% 28723/28737] Install: out/host/linux-x86/bin/avbtool (priority: 4)
+[ 99% 28724/28737] Install: out/host/linux-x86/lib64/libadbd_auth.so (priority: 4)
+[ 99% 28725/28737] Install: out/target/product/CPH1989/apex/com.android.adbd/bin/adbd (priority: 4)
+[ 99% 28726/28737] host Prebuilt: adbd (out/host/linux-x86/obj/EXECUTABLES/adbd_intermediates/adbd) (priority: 4)
+[ 99% 28727/28737] Install: out/host/linux-x86/lib64/libadbd_fs.so (priority: 4)
+[ 99% 28728/28737] host Prebuilt: mkbootimg (out/host/linux-x86/obj/EXECUTABLES/mkbootimg_intermediates/mkbootimg) (priority: 4)
+[ 99% 28729/28737] Install: out/host/linux-x86/bin/adbd (priority: 3)
+[ 99% 28730/28737] Install: out/host/linux-x86/bin/mkbootimg (priority: 3)
+[ 99% 28731/28737] build out/target/product/CPH1989/dtb.img (priority: 3)
+[ 99% 28732/28737] Prebuilt:  (out/target/product/CPH1989/kernel) (priority: 3)
+[ 99% 28733/28737] build out/target/product/CPH1989/obj/ETC/recovery_text_res_intermediates/installing_text.png (priority: 6)
+[ 99% 28734/28737] build out/target/product/CPH1989/obj/PACKAGING/recovery_intermediates/ramdisk_files-timestamp (priority: 5)
+[ 99% 28735/28737] ----- Making uncompressed recovery ramdisk ------ (priority: 4)
+[ 99% 28736/28737] ----- Making compressed recovery ramdisk ------ (priority: 3)
+[100% 28737/28737] build out/target/product/CPH1989/recovery.img (priority: 2)
+
+#### build completed successfully (02:06:21 (hh:mm:ss)) ####
+
 == out/error.log
