@@ -1,7 +1,7 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 #
-# OPPO Reno2 F (CPH1989, MT6771) - AERA bring-up with FBE decryption.
+# OPPO Reno2 F (CPH1989, MT6771) - TWRP bring-up with FBE decryption.
 
 LOCAL_PATH := device/oppo/CPH1989
 
@@ -25,11 +25,6 @@ PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 # and fscrypt_init_user0() aborts before the PIN prompt.
 PRODUCT_SHIPPING_API_LEVEL := 28
 PRODUCT_TARGET_VNDK_VERSION := 30
-
-# AERA_* device configuration moved into BoardConfig.mk: the AERA translation
-# layer (bootable/recovery/aera_config.mk + vendor/recovery/aera_soong_config.mk)
-# runs from build/make/core/config.mk right after the device BoardConfig, so a
-# product .mk file was too late for those values.
 
 PRODUCT_PACKAGES_ENG += \
     tzdata_twrp
