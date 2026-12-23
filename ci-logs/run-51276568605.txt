@@ -1,0 +1,21 @@
+== Wed Dec 23 07:51:06 UTC 2026 run=51276568605 sha=12fcf97b10a12a13a486ff6cb5f0b241c027ba0c
+               total        used        free      shared  buff/cache   available
+Mem:           15988         659        3223          51       12105       14650
+Swap:              0           0           0
+/dev/root       146G   98G   49G  67% /
+== oom/kill messages
+== last 250 lines of build.log
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       146G   98G   49G  67% /
+tmpfs           7.9G  172K  7.9G   1% /dev/shm
+tmpfs           3.2G 1000K  3.2G   1% /run
+tmpfs           5.0M     0  5.0M   0% /run/lock
+efivarfs        128M   34K  128M   1% /sys/firmware/efi/efivars
+/dev/sda15      105M  6.1M   99M   6% /boot/efi
+tmpfs           1.6G   12K  1.6G   1% /run/user/1001
+               total        used        free      shared  buff/cache   available
+Mem:           15988         595        4868          51       10524       14715
+Swap:              0           0           0
+18G	/home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/twrp/.repo
+57G	/home/runner/work/recovery_device_oppo_CPH1989/recovery_device_oppo_CPH1989/twrp
+== out/error.log
