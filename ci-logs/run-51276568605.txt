@@ -1,258 +1,258 @@
-== Wed Dec 23 09:31:22 UTC 2026 run=51276568605 sha=12fcf97b10a12a13a486ff6cb5f0b241c027ba0c
+== Wed Dec 23 09:33:24 UTC 2026 run=51276568605 sha=12fcf97b10a12a13a486ff6cb5f0b241c027ba0c
                total        used        free      shared  buff/cache   available
-Mem:           15988        5737         693          32        9557        9872
-Swap:          28671         184       28487
-/dev/root       146G  114G   33G  78% /
+Mem:           15988        5838         420          32        9730        9771
+Swap:          28671         183       28488
+/dev/root       146G  114G   32G  79% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 54% 15620/28737] //external/gptfdisk:libgptf clang++ guid.cc (priority: 13)
-[ 54% 15621/28737] //external/gptfdisk:libgptf clang++ gptpart.cc (priority: 13)
-[ 54% 15622/28737] //external/gptfdisk:libgptf clang++ mbrpart.cc (priority: 13)
-[ 54% 15623/28737] //external/gptfdisk:libgptf clang++ basicmbr.cc (priority: 13)
-[ 54% 15624/28737] //external/gptfdisk:libgptf clang++ mbr.cc (priority: 13)
-[ 54% 15625/28737] //external/gptfdisk:libgptf clang++ gpt.cc (priority: 13)
-[ 54% 15626/28737] //external/gptfdisk:libgptf clang++ bsd.cc (priority: 13)
-[ 54% 15627/28737] //external/gptfdisk:libgptf clang++ parttypes.cc (priority: 13)
-[ 54% 15628/28737] //external/gptfdisk:libgptf clang++ attributes.cc (priority: 13)
-[ 54% 15629/28737] //external/gptfdisk:libgptf clang++ android_popt.cc (priority: 13)
-[ 54% 15630/28737] //external/gptfdisk:libgptf clang++ diskio.cc (priority: 13)
-[ 54% 15631/28737] //system/gsid:libgsi strip libgsi.so (priority: 13)
-[ 54% 15632/28737] //external/gptfdisk:libgptf clang++ diskio-unix.cc (priority: 13)
-[ 54% 15633/28737] //system/gsid:libgsi clang++ libgsi.cpp (priority: 13)
-[ 54% 15634/28737] //system/gsid:libgsi strip libgsi.so (priority: 13)
-[ 54% 15635/28737] //system/gsid:libgsi clang++ libgsi.cpp [arm] (priority: 13)
-[ 54% 15636/28737] //bootable/recovery/gui2:libgui2 clang++ console/messages.cpp (priority: 13)
-[ 54% 15637/28737] //bootable/recovery/gui2:libgui2 clang++ app/gui2_loop.cpp (priority: 13)
-[ 54% 15638/28737] //bootable/recovery/gui2:libgui2 clang++ app/gui2_lifecycle.cpp (priority: 13)
-[ 54% 15639/28737] //bootable/recovery/gui2:libgui2 clang++ app/screen_actions.cpp (priority: 13)
-[ 54% 15640/28737] //bootable/recovery/gui2:libgui2 clang++ components/icon.cpp (priority: 13)
-[ 54% 15641/28737] //bootable/recovery/gui2:libgui2 clang++ components/icon_card.cpp (priority: 13)
-[ 54% 15642/28737] //bootable/recovery/gui2:libgui2 clang++ components/choice_card.cpp (priority: 13)
-[ 54% 15643/28737] //bootable/recovery/gui2:libgui2 clang++ components/apply_button.cpp (priority: 13)
-[ 54% 15644/28737] //bootable/recovery/gui2:libgui2 clang++ components/slider_card.cpp (priority: 13)
-[ 54% 15645/28737] //bootable/recovery/gui2:libgui2 clang++ components/check_row.cpp (priority: 13)
-[ 54% 15646/28737] //bootable/recovery/gui2:libgui2 clang++ components/pattern_lock.cpp (priority: 13)
-[ 54% 15647/28737] //bootable/recovery/gui2:libgui2 clang++ components/keyboard.cpp (priority: 13)
-bootable/recovery/gui2/components/keyboard.cpp:801:34: warning: 'lv_obj_has_flag' is deprecated: Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj). [-Wdeprecated-declarations]
-  801 |   while (scroller != nullptr && !lv_obj_has_flag(scroller, LV_OBJ_FLAG_SCROLLABLE))
-      |                                  ^
-external/lvgl/include/lvgl/core/lv_obj.h:544:1: note: 'lv_obj_has_flag' has been explicitly marked deprecated here
-  544 | LV_DEPRECATED("Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj).")
-      | ^
-external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
-  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
-      |                                           ^
-1 warning generated.
-[ 54% 15648/28737] //bootable/recovery/gui2:libgui2 clang++ components/tab_bar.cpp (priority: 13)
-[ 54% 15649/28737] //bootable/recovery/gui2:libgui2 clang++ components/quick_action_button.cpp (priority: 13)
-[ 54% 15650/28737] //bootable/recovery/gui2:libgui2 clang++ components/setting_card.cpp (priority: 13)
-[ 54% 15651/28737] //bootable/recovery/gui2:libgui2 clang++ components/section_label.cpp (priority: 13)
-[ 54% 15652/28737] //bootable/recovery/gui2:libgui2 clang++ components/option_card.cpp (priority: 13)
-[ 54% 15653/28737] //bootable/recovery/gui2:libgui2 clang++ components/tip_card.cpp (priority: 13)
-[ 54% 15654/28737] //bootable/recovery/gui2:libgui2 clang++ components/flat_button.cpp (priority: 13)
-[ 54% 15655/28737] //bootable/recovery/gui2:libgui2 clang++ components/slider.cpp (priority: 13)
-[ 54% 15656/28737] //bootable/recovery/gui2:libgui2 clang++ components/swipe_slider.cpp (priority: 13)
-[ 54% 15657/28737] //bootable/recovery/gui2:libgui2 clang++ core/ui_helpers.cpp (priority: 13)
-bootable/recovery/gui2/core/ui_helpers.cpp:57:3: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
-   57 |   lv_obj_add_flag(body, LV_OBJ_FLAG_USER_1);
-      |   ^
-external/lvgl/include/lvgl/core/lv_obj.h:238:1: note: 'lv_obj_add_flag' has been explicitly marked deprecated here
-  238 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true).")
-      | ^
-external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
-  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
-      |                                           ^
-bootable/recovery/gui2/core/ui_helpers.cpp:69:7: warning: 'lv_obj_has_flag' is deprecated: Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj). [-Wdeprecated-declarations]
-   69 |   if (lv_obj_has_flag(root, LV_OBJ_FLAG_USER_1)) {
-      |       ^
-external/lvgl/include/lvgl/core/lv_obj.h:544:1: note: 'lv_obj_has_flag' has been explicitly marked deprecated here
-  544 | LV_DEPRECATED("Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj).")
-      | ^
-external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
-  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
-      |                                           ^
-bootable/recovery/gui2/core/ui_helpers.cpp:77:13: warning: 'lv_obj_has_flag' is deprecated: Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj). [-Wdeprecated-declarations]
-   77 |         if (lv_obj_has_flag(child, LV_OBJ_FLAG_HIDDEN)) continue;
-      |             ^
-external/lvgl/include/lvgl/core/lv_obj.h:544:1: note: 'lv_obj_has_flag' has been explicitly marked deprecated here
-  544 | LV_DEPRECATED("Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj).")
-      | ^
-external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
-  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
-      |                                           ^
-bootable/recovery/gui2/core/ui_helpers.cpp:83:14: warning: 'lv_obj_has_flag' is deprecated: Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj). [-Wdeprecated-declarations]
-   83 |         if (!lv_obj_has_flag(child, LV_OBJ_FLAG_HIDDEN)) lv_obj_set_height(child, tallest);
-      |              ^
-external/lvgl/include/lvgl/core/lv_obj.h:544:1: note: 'lv_obj_has_flag' has been explicitly marked deprecated here
-  544 | LV_DEPRECATED("Use the dedicated lv_obj_is_<flag>() functions instead, e.g. lv_obj_is_hidden(obj).")
-      | ^
-external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
-  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
-      |                                           ^
-4 warnings generated.
-[ 54% 15658/28737] //bootable/recovery/gui2:libgui2 clang++ core/ui_metrics.cpp (priority: 13)
-[ 54% 15659/28737] //bootable/recovery/gui2:libgui2 clang++ core/ui_event_guard.cpp (priority: 13)
-[ 54% 15660/28737] //bootable/recovery/gui2:libgui2 clang++ core/wheel_scroll.cpp (priority: 13)
-[ 54% 15661/28737] //bootable/recovery/gui2:libgui2 clang++ gui2_svg_cache.cpp (priority: 13)
-[ 54% 15662/28737] //bootable/recovery/gui2:libgui2 clang++ backend/rgb_to_i420.cpp (priority: 13)
-[ 54% 15663/28737] //bootable/recovery/gui2:libgui2 clang++ gui2.cpp (priority: 13)
-bootable/recovery/gui2/gui2.cpp:1862:5: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
- 1862 |     lv_obj_add_flag(page_state.file_input_error, LV_OBJ_FLAG_HIDDEN);
-      |     ^
-external/lvgl/include/lvgl/core/lv_obj.h:238:1: note: 'lv_obj_add_flag' has been explicitly marked deprecated here
-  238 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true).")
-      | ^
-external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
-  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
-      |                                           ^
-bootable/recovery/gui2/gui2.cpp:1886:3: warning: 'lv_obj_remove_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false). [-Wdeprecated-declarations]
- 1886 |   lv_obj_remove_flag(page_state.file_input_error, LV_OBJ_FLAG_HIDDEN);
-      |   ^
-external/lvgl/include/lvgl/core/lv_obj.h:247:1: note: 'lv_obj_remove_flag' has been explicitly marked deprecated here
-  247 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false).")
-      | ^
-external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
-  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
-      |                                           ^
-2 warnings generated.
-[ 54% 15664/28737] //bootable/recovery/gui2:libgui2 clang++ backend/webm_vp8.cpp (priority: 13)
-[ 54% 15665/28737] //bootable/recovery/gui2:libgui2 clang++ backend/status_backend.cpp (priority: 13)
-[ 54% 15666/28737] //bootable/recovery/gui2:libgui2 clang++ i18n/en.cpp (priority: 13)
-[ 54% 15667/28737] //bootable/recovery/gui2:libgui2 clang++ i18n/i18n.cpp (priority: 13)
-[ 54% 15668/28737] //bootable/recovery/gui2:libgui2 clang++ i18n/ru.cpp (priority: 13)
-[ 54% 15669/28737] //bootable/recovery/gui2:libgui2 clang++ i18n/zh_cn.cpp (priority: 13)
-[ 54% 15670/28737] //bootable/recovery/gui2:libgui2 clang++ i18n/zh_tw.cpp (priority: 13)
-[ 54% 15671/28737] //bootable/recovery/gui2:libgui2 clang++ theme/font_manager.cpp (priority: 13)
-[ 54% 15672/28737] //bootable/recovery/gui2:libgui2 clang++ gui2_display.cpp (priority: 13)
-[ 54% 15673/28737] //bootable/recovery/gui2:libgui2 clang++ pages/action_definitions.cpp (priority: 13)
-[ 54% 15674/28737] //bootable/recovery/gui2:libgui2 clang++ gui2_input.cpp (priority: 13)
-[ 54% 15675/28737] //bootable/recovery/gui2:libgui2 clang++ pages/action_page.cpp (priority: 13)
-[ 54% 15676/28737] //bootable/recovery/gui2:libgui2 clang++ pages/advanced_page.cpp (priority: 13)
-[ 54% 15677/28737] //bootable/recovery/gui2:libgui2 clang++ pages/console_page.cpp (priority: 13)
-[ 54% 15678/28737] //bootable/recovery/gui2:libgui2 clang++ pages/export_log_page.cpp (priority: 13)
-[ 54% 15679/28737] //bootable/recovery/gui2:libgui2 clang++ pages/home_page.cpp (priority: 13)
-[ 54% 15680/28737] //bootable/recovery/gui2:libgui2 clang++ pages/hardware_page.cpp (priority: 13)
-[ 54% 15681/28737] //bootable/recovery/gui2:libgui2 clang++ pages/page_router.cpp (priority: 13)
-[ 54% 15682/28737] //bootable/recovery/gui2:libgui2 clang++ pages/language_page.cpp (priority: 13)
-[ 54% 15683/28737] //bootable/recovery/gui2:libgui2 clang++ pages/reboot_page.cpp (priority: 13)
-[ 54% 15684/28737] //bootable/recovery/gui2:libgui2 clang++ pages/general_settings_page.cpp (priority: 13)
-[ 54% 15685/28737] //bootable/recovery/gui2:libgui2 clang++ pages/select_storage_page.cpp (priority: 13)
-[ 54% 15686/28737] //bootable/recovery/gui2:libgui2 clang++ pages/file_actions_page.cpp (priority: 13)
-[ 54% 15687/28737] //bootable/recovery/gui2:libgui2 clang++ pages/file_input_page.cpp (priority: 13)
-bootable/recovery/gui2/pages/file_input_page.cpp:91:5: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
-   91 |     lv_obj_add_flag(view.submit, LV_OBJ_FLAG_STATE_TRICKLE);
-      |     ^
-external/lvgl/include/lvgl/core/lv_obj.h:238:1: note: 'lv_obj_add_flag' has been explicitly marked deprecated here
-  238 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true).")
-      | ^
-external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
-  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
-      |                                           ^
-bootable/recovery/gui2/pages/file_input_page.cpp:96:5: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
-   96 |     lv_obj_add_flag(view.error, LV_OBJ_FLAG_HIDDEN);
-      |     ^
-external/lvgl/include/lvgl/core/lv_obj.h:238:1: note: 'lv_obj_add_flag' has been explicitly marked deprecated here
-  238 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true).")
-      | ^
-external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
-  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
-      |                                           ^
-2 warnings generated.
-[ 54% 15688/28737] //bootable/recovery/gui2:libgui2 clang++ pages/install_confirm_page.cpp (priority: 13)
-[ 54% 15689/28737] //bootable/recovery/gui2:libgui2 clang++ pages/file_manager_page.cpp (priority: 13)
-bootable/recovery/gui2/pages/file_manager_page.cpp:66:3: warning: 'lv_obj_remove_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false). [-Wdeprecated-declarations]
-   66 |   lv_obj_remove_flag(holder, LV_OBJ_FLAG_CLICKABLE);
-      |   ^
-external/lvgl/include/lvgl/core/lv_obj.h:247:1: note: 'lv_obj_remove_flag' has been explicitly marked deprecated here
-  247 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false).")
-      | ^
-external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
-  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
-      |                                           ^
-bootable/recovery/gui2/pages/file_manager_page.cpp:177:3: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
-  177 |   lv_obj_add_flag(lv_obj_get_parent(button), LV_OBJ_FLAG_HIDDEN);
-      |   ^
-external/lvgl/include/lvgl/core/lv_obj.h:238:1: note: 'lv_obj_add_flag' has been explicitly marked deprecated here
-  238 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true).")
-      | ^
-external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
-  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
-      |                                           ^
-bootable/recovery/gui2/pages/file_manager_page.cpp:753:3: warning: 'lv_obj_remove_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false). [-Wdeprecated-declarations]
-  753 |   lv_obj_remove_flag(backdrop, LV_OBJ_FLAG_CLICKABLE);
-      |   ^
-external/lvgl/include/lvgl/core/lv_obj.h:247:1: note: 'lv_obj_remove_flag' has been explicitly marked deprecated here
-  247 | LV_DEPRECATED("Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false).")
-      | ^
-external/lvgl/include/lvgl/core/../lv_types.h:486:43: note: expanded from macro 'LV_DEPRECATED'
-  486 | #define LV_DEPRECATED(msg) __attribute__((deprecated(msg)))
-      |                                           ^
-3 warnings generated.
-[ 54% 15690/28737] //bootable/recovery/gui2:libgui2 clang++ pages/terminal_page.cpp (priority: 13)
-[ 54% 15691/28737] //bootable/recovery/gui2:libgui2 clang++ pages/wifi_page.cpp (priority: 13)
-[ 54% 15692/28737] //bootable/recovery/gui2:libgui2 clang++ pages/system_read_only_page.cpp (priority: 13)
-[ 54% 15693/28737] //bootable/recovery/gui2:libgui2 clang++ pages/sideload_page.cpp (priority: 13)
-[ 54% 15694/28737] //bootable/recovery/gui2:libgui2 clang++ pages/fastbootd_page.cpp (priority: 13)
-[ 54% 15695/28737] //bootable/recovery/gui2:libgui2 clang++ pages/tool_pages.cpp (priority: 13)
-[ 54% 15696/28737] //bootable/recovery/gui2:libgui2 clang++ pages/settings_page.cpp (priority: 13)
-[ 54% 15697/28737] //bootable/recovery/gui2:libgui2 clang++ pages/backup_page.cpp (priority: 13)
-[ 54% 15698/28737] //bootable/recovery/gui2:libgui2 clang++ pages/decrypt_page.cpp (priority: 13)
-[ 54% 15699/28737] //bootable/recovery/gui2:libgui2 clang++ pages/mount_page.cpp (priority: 13)
-[ 54% 15700/28737] //bootable/recovery/gui2:libgui2 clang++ pages/wipe_page.cpp (priority: 13)
-[ 54% 15701/28737] //bootable/recovery/gui2:libgui2 clang++ pages/progress_page.cpp (priority: 13)
-[ 54% 15702/28737] //bootable/recovery/gui2:libgui2 clang++ pages/restore_page.cpp (priority: 13)
-[ 54% 15703/28737] //bootable/recovery/gui2:libgui2 clang++ pages/timezone_page.cpp (priority: 13)
-[ 54% 15704/28737] //bootable/recovery/gui2:libgui2 clang++ pages/timezone_logic.cpp (priority: 13)
-[ 54% 15705/28737] //bootable/recovery/gui2:libgui2 clang++ shell/page_scaffold.cpp (priority: 13)
-[ 54% 15706/28737] //bootable/recovery/gui2:libgui2 clang++ shell/quick_panel.cpp (priority: 13)
-[ 54% 15707/28737] //bootable/recovery/gui2:libgui2 clang++ shell/confirm_dialog.cpp (priority: 13)
-[ 54% 15708/28737] //bootable/recovery/gui2:libgui2 clang++ shell/quick_panel_controller.cpp (priority: 13)
-[ 54% 15709/28737] //bootable/recovery/gui2:libgui2 clang++ shell/bottom_navigation.cpp (priority: 13)
-[ 54% 15710/28737] //bootable/recovery/gui2:libgui2 clang++ shell/gui_shell_base.cpp (priority: 13)
-[ 54% 15711/28737] //bootable/recovery/gui2:libgui2 clang++ shell/navigation_fade.cpp (priority: 13)
-[ 54% 15712/28737] //bootable/recovery/gui2:libgui2 clang++ shell/mouse_cursor.cpp (priority: 13)
-[ 54% 15713/28737] //bootable/recovery/gui2:libgui2 clang++ shell/page_host.cpp (priority: 13)
-[ 54% 15714/28737] //bootable/recovery/gui2:libgui2 clang++ shell/status_bar.cpp (priority: 13)
-[ 54% 15715/28737] //bootable/recovery/gui2:libgui2 clang++ shell/screen_feedback.cpp (priority: 13)
-[ 54% 15716/28737] //bootable/recovery/gui2:libgui2 clang++ shell/status_bar_controller.cpp (priority: 13)
-[ 54% 15717/28737] //bootable/recovery/gui2:libgui2 clang++ shell/screen_lock.cpp (priority: 13)
-[ 54% 15718/28737] //hardware/libhardware:libhardware generate toc libhardware.so (priority: 13)
-[ 54% 15719/28737] //hardware/libhardware_legacy:libhardware_legacy strip libhardware_legacy.so (priority: 13)
-[ 54% 15720/28737] //bootable/recovery/gui2:libgui2 clang++ shell/splash.cpp (priority: 13)
-[ 54% 15721/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 13)
-[ 54% 15722/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 13)
-[ 54% 15723/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 13)
-[ 54% 15724/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 13)
-[ 54% 15725/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 13)
-[ 54% 15726/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 13)
-[ 54% 15727/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 13)
-[ 54% 15728/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 13)
-[ 54% 15729/28737] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 13)
-[ 54% 15730/28737] //system/core/healthd:libhealthd_charger clang++ healthd_mode_charger_hidl.cpp (priority: 13)
-[ 54% 15731/28737] //system/core/healthd:libhealthd_charger_nops clang++ healthd_mode_charger_nops.cpp (priority: 13)
-[ 54% 15732/28737] //system/core/healthd:libhealthd_charger_ui clang++ healthd_mode_charger.cpp (priority: 13)
-[ 54% 15733/28737] //system/core/healthd:libhealthd_charger_ui clang++ AnimationParser.cpp (priority: 13)
-[ 54% 15734/28737] //system/core/healthd:libhealthd_draw clang++ healthd_draw.cpp (priority: 13)
-[ 54% 15735/28737] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp (priority: 13)
-[ 54% 15736/28737] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 13)
-[ 54% 15737/28737] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 13)
-[ 54% 15738/28737] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 13)
-[ 54% 15739/28737] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 13)
-[ 54% 15740/28737] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 13)
-[ 54% 15741/28737] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 13)
-[ 54% 15742/28737] //system/tools/hidl/utils:libhidl-gen-utils clang++ FQName.cpp (priority: 13)
-[ 54% 15743/28737] //system/tools/hidl/utils:libhidl-gen-utils clang++ FqInstance.cpp (priority: 13)
-[ 54% 15744/28737] //bionic/libc:libicu4x_bionic rustc bionic/icu4x.rs (priority: 13)
-[ 54% 15745/28737] //external/icu/icu4c/source/i18n:libicui18n generate toc libicui18n.so (priority: 13)
-[ 54% 15746/28737] //system/incremental_delivery/incfs:libincfs strip libincfs.so (priority: 13)
-[ 54% 15747/28737] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IIncrementalServiceConnector.cpp (priority: 13)
-[ 54% 15748/28737] //hardware/interfaces/health/utils/libhealthshim:libhealthshim clang++ shim.cpp (priority: 13)
-hardware/interfaces/health/utils/libhealthshim/shim.cpp:224:67: warning: parameter 'in_value' set but not used [-Wunused-but-set-parameter]
-  224 | ScopedAStatus HealthShim::setChargingPolicy(BatteryChargingPolicy in_value) {
-      |                                                                   ^
-1 warning generated.
-[ 54% 15749/28737] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IncrementalFileSystemControlParcel.cpp (priority: 13)
-[ 54% 15750/28737] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IIncrementalServiceConnector.cpp (priority: 13)
-[ 54% 15751/28737] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IncrementalFileSystemControlParcel.cpp (priority: 13)
-[ 54% 15752/28737] //system/core/init:libinit clang++ action.cpp (priority: 13)
+[ 56% 16173/28737] //bootable/recovery/otautil:libotautil clang++ package.cpp [arm] (priority: 13)
+[ 56% 16174/28737] //bootable/recovery/otautil:libotautil clang++ paths.cpp [arm] (priority: 13)
+[ 56% 16175/28737] //bootable/recovery/otautil:libotautil clang++ rangeset.cpp [arm] (priority: 13)
+[ 56% 16176/28737] //bootable/recovery/otautil:libotautil clang++ sysutil.cpp [arm] (priority: 13)
+[ 56% 16177/28737] //bootable/recovery/otautil:libotautil clang++ asn1_decoder.cpp (priority: 13)
+[ 56% 16178/28737] //bootable/recovery/otautil:libotautil clang++ dirutil.cpp (priority: 13)
+[ 56% 16179/28737] //bootable/recovery/otautil:libotautil clang++ package.cpp (priority: 13)
+[ 56% 16180/28737] //bootable/recovery/otautil:libotautil clang++ paths.cpp (priority: 13)
+[ 56% 16181/28737] //bootable/recovery/otautil:libotautil clang++ rangeset.cpp (priority: 13)
+[ 56% 16182/28737] //bootable/recovery/otautil:libotautil clang++ sysutil.cpp (priority: 13)
+[ 56% 16183/28737] //bootable/recovery/otautil:libotautil clang++ verifier.cpp (priority: 13)
+[ 56% 16184/28737] //system/core/libpackagelistparser:libpackagelistparser clang++ packagelistparser.cpp (priority: 13)
+[ 56% 16185/28737] //external/pcre:libpcre2 clang src/pcre2_auto_possess.c (priority: 13)
+[ 56% 16186/28737] //external/pcre:libpcre2 clang src/pcre2_chartables.c (priority: 13)
+[ 56% 16187/28737] //external/pcre:libpcre2 clang src/pcre2_chkdint.c (priority: 13)
+[ 56% 16188/28737] //external/pcre:libpcre2 clang src/pcre2_compile.c (priority: 13)
+[ 56% 16189/28737] //external/pcre:libpcre2 clang src/pcre2_config.c (priority: 13)
+[ 56% 16190/28737] //external/pcre:libpcre2 clang src/pcre2_context.c (priority: 13)
+[ 56% 16191/28737] //external/pcre:libpcre2 clang src/pcre2_convert.c (priority: 13)
+[ 56% 16192/28737] //external/pcre:libpcre2 clang src/pcre2_dfa_match.c (priority: 13)
+[ 56% 16193/28737] //external/pcre:libpcre2 clang src/pcre2_error.c (priority: 13)
+[ 56% 16194/28737] //external/pcre:libpcre2 clang src/pcre2_extuni.c (priority: 13)
+[ 56% 16195/28737] //external/pcre:libpcre2 clang src/pcre2_find_bracket.c (priority: 13)
+[ 56% 16196/28737] //external/pcre:libpcre2 clang src/pcre2_jit_compile.c (priority: 13)
+[ 56% 16197/28737] //external/pcre:libpcre2 clang src/pcre2_maketables.c (priority: 13)
+[ 56% 16198/28737] //external/pcre:libpcre2 clang src/pcre2_match_data.c (priority: 13)
+[ 56% 16199/28737] //external/pcre:libpcre2 clang src/pcre2_match.c (priority: 13)
+[ 56% 16200/28737] //bootable/recovery/otautil:libotautil clang++ verifier.cpp [arm] (priority: 13)
+[ 56% 16201/28737] //external/pcre:libpcre2 clang src/pcre2_newline.c (priority: 13)
+[ 56% 16202/28737] //external/pcre:libpcre2 clang src/pcre2_ord2utf.c (priority: 13)
+[ 56% 16203/28737] //external/pcre:libpcre2 clang src/pcre2_pattern_info.c (priority: 13)
+[ 56% 16204/28737] //external/pcre:libpcre2 clang src/pcre2_script_run.c (priority: 13)
+[ 56% 16205/28737] //external/pcre:libpcre2 clang src/pcre2_serialize.c (priority: 13)
+[ 56% 16206/28737] //external/pcre:libpcre2 clang src/pcre2_string_utils.c (priority: 13)
+[ 56% 16207/28737] //external/pcre:libpcre2 clang src/pcre2_study.c (priority: 13)
+[ 56% 16208/28737] //external/pcre:libpcre2 clang src/pcre2_substring.c (priority: 13)
+[ 56% 16209/28737] //external/pcre:libpcre2 clang src/pcre2_substitute.c (priority: 13)
+[ 56% 16210/28737] //external/pcre:libpcre2 clang src/pcre2_tables.c (priority: 13)
+[ 56% 16211/28737] //external/pcre:libpcre2 clang src/pcre2_ucd.c (priority: 13)
+[ 56% 16212/28737] //external/pcre:libpcre2 clang src/pcre2_valid_utf.c (priority: 13)
+[ 56% 16213/28737] //external/pcre:libpcre2 clang src/pcre2_xclass.c (priority: 13)
+[ 56% 16214/28737] //external/libpng:libpng generate toc libpng.so (priority: 13)
+[ 56% 16215/28737] //external/libpng:libpng strip libpng.so [arm] (priority: 13)
+[ 56% 16216/28737] //system/core/libprocessgroup:libprocessgroup strip libprocessgroup.so (priority: 13)
+[ 56% 16217/28737] //system/core/libprocessgroup/setup:libprocessgroup_setup strip libprocessgroup_setup.so (priority: 13)
+[ 56% 16218/28737] //system/core/libprocessgroup/util:libprocessgroup_util clang++ cgroup_controller.cpp [arm] (priority: 13)
+[ 56% 16219/28737] //system/core/libprocessgroup/util:libprocessgroup_util clang++ cgroup_descriptor.cpp [arm] (priority: 13)
+[ 56% 16220/28737] //system/libprocinfo:libprocinfo clang++ process.cpp (priority: 13)
+[ 56% 16221/28737] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser static link libpropertyinfoparser.a (priority: 13)
+[ 56% 16222/28737] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser clang++ property_info_parser.cpp (priority: 13)
+[ 56% 16223/28737] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser clang++ property_info_parser.cpp (priority: 13)
+[ 56% 16224/28737] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ property_info_file.cpp (priority: 13)
+[ 56% 16225/28737] //system/core/libprocessgroup/util:libprocessgroup_util clang++ util.cpp [arm] (priority: 13)
+[ 56% 16226/28737] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ property_info_serializer.cpp (priority: 13)
+[ 56% 16227/28737] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ trie_builder.cpp (priority: 13)
+[ 56% 16228/28737] //external/protobuf:libprotobuf-cpp-lite generate toc libprotobuf-cpp-lite.so (priority: 13)
+[ 56% 16229/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/any_lite.cc (priority: 13)
+[ 56% 16230/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arena.cc (priority: 13)
+[ 56% 16231/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenastring.cc (priority: 13)
+[ 56% 16232/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenaz_sampler.cc (priority: 13)
+[ 56% 16233/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/extension_set.cc (priority: 13)
+[ 56% 16234/28737] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ trie_serializer.cpp (priority: 13)
+[ 56% 16235/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_enum_util.cc (priority: 13)
+[ 56% 16236/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_message_tctable_lite.cc (priority: 13)
+[ 56% 16237/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_message_util.cc (priority: 13)
+[ 56% 16238/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/implicit_weak_message.cc (priority: 13)
+[ 56% 16239/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/inlined_string_field.cc (priority: 13)
+[ 56% 16240/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/io_win32.cc (priority: 13)
+[ 56% 16241/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/coded_stream.cc (priority: 13)
+[ 56% 16242/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/strtod.cc (priority: 13)
+[ 56% 16243/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream.cc (priority: 13)
+[ 56% 16244/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream_impl.cc (priority: 13)
+[ 56% 16245/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream_impl_lite.cc (priority: 13)
+[ 56% 16246/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/map.cc (priority: 13)
+[ 56% 16247/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/message_lite.cc (priority: 13)
+[ 56% 16248/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/parse_context.cc (priority: 13)
+[ 56% 16249/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/repeated_field.cc (priority: 13)
+[ 56% 16250/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/repeated_ptr_field.cc (priority: 13)
+[ 56% 16251/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/bytestream.cc (priority: 13)
+[ 56% 16252/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/common.cc (priority: 13)
+[ 56% 16253/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/int128.cc (priority: 13)
+[ 56% 16254/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/status.cc (priority: 13)
+[ 56% 16255/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/statusor.cc (priority: 13)
+[ 56% 16256/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/stringpiece.cc (priority: 13)
+[ 56% 16257/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/stringprintf.cc (priority: 13)
+[ 56% 16258/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/structurally_valid.cc (priority: 13)
+[ 56% 16259/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/strutil.cc (priority: 13)
+[ 56% 16260/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/time.cc (priority: 13)
+[ 56% 16261/28737] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/wire_format_lite.cc (priority: 13)
+[ 56% 16262/28737] //bootable/recovery/recovery_utils:librecovery_utils clang++ battery_utils.cpp (priority: 13)
+[ 56% 16263/28737] //bootable/recovery/recovery_utils:librecovery_utils clang++ logging.cpp (priority: 13)
+[ 56% 16264/28737] //bootable/recovery/recovery_utils:librecovery_utils clang++ parse_install_logs.cpp (priority: 13)
+[ 56% 16265/28737] //bootable/recovery/recovery_utils:librecovery_utils clang++ roots.cpp (priority: 13)
+[ 56% 16266/28737] //bootable/recovery/recovery_utils:librecovery_utils static link librecovery_utils.a (priority: 13)
+[ 56% 16267/28737] //bootable/recovery/recovery_utils:librecovery_utils clang++ thermalutil.cpp (priority: 13)
+[ 56% 16268/28737] //external/rust/android-crates-io/crates/rustc-demangle-capi:librustc_demangle_static rustc src/lib.rs (priority: 13)
+[ 56% 16269/28737] //external/magisk-prebuilt/resetprop:libresetprop link libresetprop.so (priority: 13)
+[ 56% 16270/28737] //external/scudo:libscudo clang++ standalone/checksum.cpp (priority: 13)
+[ 56% 16271/28737] //external/scudo:libscudo clang++ standalone/common.cpp (priority: 13)
+[ 56% 16272/28737] //external/scrypt:libscrypt_static clang lib/crypto/crypto_scrypt-neon.c (priority: 13)
+[ 56% 16273/28737] //external/scudo:libscudo clang++ standalone/condition_variable_linux.cpp (priority: 13)
+[ 56% 16274/28737] //external/scudo:libscudo clang++ standalone/flags.cpp (priority: 13)
+[ 56% 16275/28737] //external/scudo:libscudo clang++ standalone/flags_parser.cpp (priority: 13)
+[ 56% 16276/28737] //external/scudo:libscudo clang++ standalone/linux.cpp (priority: 13)
+[ 56% 16277/28737] //external/scudo:libscudo clang++ standalone/mem_map.cpp (priority: 13)
+[ 56% 16278/28737] //external/scudo:libscudo clang++ standalone/mem_map_linux.cpp (priority: 13)
+[ 56% 16279/28737] //external/scudo:libscudo clang++ standalone/release.cpp (priority: 13)
+[ 56% 16280/28737] //external/scudo:libscudo clang++ standalone/report.cpp (priority: 13)
+[ 56% 16281/28737] //external/scudo:libscudo clang++ standalone/report_linux.cpp (priority: 13)
+[ 56% 16282/28737] //external/scudo:libscudo clang++ standalone/string_utils.cpp (priority: 13)
+[ 56% 16283/28737] //external/scudo:libscudo clang++ standalone/timing.cpp (priority: 13)
+[ 56% 16284/28737] //external/scudo:libscudo clang++ standalone/wrappers_c_bionic.cpp (priority: 13)
+[ 56% 16285/28737] //external/scudo:libscudo clang++ standalone/crc32_hw.cpp (priority: 13)
+[ 56% 16286/28737] //external/scudo:libscudo clang++ standalone/common.cpp (priority: 13)
+[ 56% 16287/28737] //external/scudo:libscudo clang++ standalone/checksum.cpp (priority: 13)
+[ 56% 16288/28737] //external/scudo:libscudo clang++ standalone/condition_variable_linux.cpp (priority: 13)
+[ 56% 16289/28737] //external/scudo:libscudo clang++ standalone/flags.cpp (priority: 13)
+[ 56% 16290/28737] //external/scudo:libscudo clang++ standalone/flags_parser.cpp (priority: 13)
+[ 56% 16291/28737] //external/scudo:libscudo clang++ standalone/linux.cpp (priority: 13)
+[ 56% 16292/28737] //external/scudo:libscudo clang++ standalone/mem_map.cpp (priority: 13)
+[ 56% 16293/28737] //external/scudo:libscudo clang++ standalone/mem_map_linux.cpp (priority: 13)
+[ 56% 16294/28737] //external/scudo:libscudo clang++ standalone/release.cpp (priority: 13)
+[ 56% 16295/28737] //external/scudo:libscudo clang++ standalone/report.cpp (priority: 13)
+[ 56% 16296/28737] //external/scudo:libscudo clang++ standalone/report_linux.cpp (priority: 13)
+[ 56% 16297/28737] //external/scudo:libscudo clang++ standalone/string_utils.cpp (priority: 13)
+[ 56% 16298/28737] //external/scudo:libscudo clang++ standalone/timing.cpp (priority: 13)
+[ 56% 16299/28737] //external/scudo:libscudo clang++ standalone/crc32_hw.cpp (priority: 13)
+[ 56% 16300/28737] //external/selinux/libselinux:libselinux header-abi-linker libselinux.so.llndk.lsdump (priority: 13)
+[ 56% 16301/28737] //external/selinux/libselinux:libselinux header-abi-linker libselinux.so.apex.lsdump (priority: 13)
+[ 56% 16302/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/android/android.c [arm] (priority: 13)
+[ 56% 16303/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/android/android_seapp.c [arm] (priority: 13)
+[ 56% 16304/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/avc.c [arm] (priority: 13)
+[ 56% 16305/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/avc_internal.c [arm] (priority: 13)
+[ 56% 16306/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/avc_sidtab.c [arm] (priority: 13)
+[ 56% 16307/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/booleans.c [arm] (priority: 13)
+[ 56% 16308/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/callbacks.c [arm] (priority: 13)
+[ 56% 16309/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/canonicalize_context.c [arm] (priority: 13)
+[ 56% 16310/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/checkAccess.c [arm] (priority: 13)
+[ 56% 16311/28737] //external/scudo:libscudo clang++ standalone/wrappers_c_bionic.cpp (priority: 13)
+[ 56% 16312/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/check_context.c [arm] (priority: 13)
+[ 56% 16313/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/compute_av.c [arm] (priority: 13)
+[ 56% 16314/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/compute_create.c [arm] (priority: 13)
+[ 56% 16315/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/compute_member.c [arm] (priority: 13)
+[ 56% 16316/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/context.c [arm] (priority: 13)
+[ 56% 16317/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/deny_unknown.c [arm] (priority: 13)
+[ 56% 16318/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/disable.c [arm] (priority: 13)
+[ 56% 16319/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/enabled.c [arm] (priority: 13)
+[ 56% 16320/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/fgetfilecon.c [arm] (priority: 13)
+[ 56% 16321/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/freecon.c [arm] (priority: 13)
+[ 56% 16322/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/fsetfilecon.c [arm] (priority: 13)
+[ 56% 16323/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/get_initial_context.c [arm] (priority: 13)
+[ 56% 16324/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/getenforce.c [arm] (priority: 13)
+[ 56% 16325/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/getfilecon.c [arm] (priority: 13)
+[ 56% 16326/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/getpeercon.c [arm] (priority: 13)
+[ 56% 16327/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/hashtab.c [arm] (priority: 13)
+[ 56% 16328/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/init.c [arm] (priority: 13)
+[ 56% 16329/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/label.c [arm] (priority: 13)
+[ 56% 16330/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/label_backends_android.c [arm] (priority: 13)
+[ 56% 16331/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/label_file.c [arm] (priority: 13)
+[ 56% 16332/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/label_support.c [arm] (priority: 13)
+[ 56% 16333/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/lgetfilecon.c [arm] (priority: 13)
+[ 56% 16334/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/load_policy.c [arm] (priority: 13)
+[ 56% 16335/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/lsetfilecon.c [arm] (priority: 13)
+[ 56% 16336/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/mapping.c [arm] (priority: 13)
+[ 56% 16337/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/matchpathcon.c [arm] (priority: 13)
+[ 56% 16338/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/policyvers.c [arm] (priority: 13)
+[ 56% 16339/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/procattr.c [arm] (priority: 13)
+[ 56% 16340/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/regex.c [arm] (priority: 13)
+[ 56% 16341/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/reject_unknown.c [arm] (priority: 13)
+[ 56% 16342/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/selinux_internal.c [arm] (priority: 13)
+[ 56% 16343/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/sestatus.c [arm] (priority: 13)
+[ 56% 16344/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/setenforce.c [arm] (priority: 13)
+[ 56% 16345/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/setfilecon.c [arm] (priority: 13)
+[ 56% 16346/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/setrans_client.c [arm] (priority: 13)
+[ 56% 16347/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/sha1.c [arm] (priority: 13)
+[ 56% 16348/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/stringrep.c [arm] (priority: 13)
+[ 56% 16349/28737] //external/selinux/libselinux:libselinux header-abi-dumper src/android/android_device.c [arm] (priority: 13)
+[ 56% 16350/28737] //external/selinux/libselinux:libselinux strip libselinux.so [arm] (priority: 13)
+[ 56% 16351/28737] //external/selinux/libselinux:libselinux clang src/android/android.c (priority: 13)
+[ 56% 16352/28737] //external/selinux/libselinux:libselinux clang src/android/android_seapp.c (priority: 13)
+[ 56% 16353/28737] //external/selinux/libselinux:libselinux clang src/avc.c (priority: 13)
+[ 56% 16354/28737] //external/selinux/libselinux:libselinux clang src/avc_internal.c (priority: 13)
+[ 56% 16355/28737] //external/selinux/libselinux:libselinux clang src/avc_sidtab.c (priority: 13)
+[ 56% 16356/28737] //external/selinux/libselinux:libselinux clang src/booleans.c (priority: 13)
+[ 56% 16357/28737] //external/selinux/libselinux:libselinux clang src/callbacks.c (priority: 13)
+[ 56% 16358/28737] //external/selinux/libselinux:libselinux clang src/canonicalize_context.c (priority: 13)
+[ 56% 16359/28737] //external/selinux/libselinux:libselinux clang src/checkAccess.c (priority: 13)
+[ 56% 16360/28737] //external/selinux/libselinux:libselinux clang src/check_context.c (priority: 13)
+[ 56% 16361/28737] //external/selinux/libselinux:libselinux clang src/compute_av.c (priority: 13)
+[ 56% 16362/28737] //external/selinux/libselinux:libselinux clang src/compute_create.c (priority: 13)
+[ 56% 16363/28737] //external/selinux/libselinux:libselinux clang src/compute_member.c (priority: 13)
+[ 56% 16364/28737] //external/selinux/libselinux:libselinux clang src/context.c (priority: 13)
+[ 56% 16365/28737] //external/selinux/libselinux:libselinux clang src/deny_unknown.c (priority: 13)
+[ 56% 16366/28737] //external/selinux/libselinux:libselinux clang src/disable.c (priority: 13)
+[ 56% 16367/28737] //external/selinux/libselinux:libselinux clang src/enabled.c (priority: 13)
+[ 56% 16368/28737] //external/selinux/libselinux:libselinux clang src/fgetfilecon.c (priority: 13)
+[ 56% 16369/28737] //external/selinux/libselinux:libselinux clang src/freecon.c (priority: 13)
+[ 56% 16370/28737] //external/selinux/libselinux:libselinux clang src/fsetfilecon.c (priority: 13)
+[ 56% 16371/28737] //external/selinux/libselinux:libselinux clang src/get_initial_context.c (priority: 13)
+[ 56% 16372/28737] //external/selinux/libselinux:libselinux clang src/getenforce.c (priority: 13)
+[ 56% 16373/28737] //external/selinux/libselinux:libselinux clang src/getfilecon.c (priority: 13)
+[ 56% 16374/28737] //external/selinux/libselinux:libselinux clang src/getpeercon.c (priority: 13)
+[ 56% 16375/28737] //external/selinux/libselinux:libselinux clang src/hashtab.c (priority: 13)
+[ 56% 16376/28737] //external/selinux/libselinux:libselinux clang src/init.c (priority: 13)
+[ 56% 16377/28737] //external/selinux/libselinux:libselinux clang src/label.c (priority: 13)
+[ 56% 16378/28737] //external/selinux/libselinux:libselinux clang src/label_backends_android.c (priority: 13)
+[ 56% 16379/28737] //external/selinux/libselinux:libselinux clang src/label_file.c (priority: 13)
+[ 56% 16380/28737] //external/selinux/libselinux:libselinux clang src/label_support.c (priority: 13)
+[ 57% 16381/28737] //external/selinux/libselinux:libselinux clang src/lgetfilecon.c (priority: 13)
+[ 57% 16382/28737] //external/selinux/libselinux:libselinux clang src/load_policy.c (priority: 13)
+[ 57% 16383/28737] //external/selinux/libselinux:libselinux clang src/mapping.c (priority: 13)
+[ 57% 16384/28737] //external/selinux/libselinux:libselinux clang src/lsetfilecon.c (priority: 13)
+[ 57% 16385/28737] //external/selinux/libselinux:libselinux clang src/matchpathcon.c (priority: 13)
+[ 57% 16386/28737] //external/selinux/libselinux:libselinux clang src/policyvers.c (priority: 13)
+[ 57% 16387/28737] //external/selinux/libselinux:libselinux clang src/procattr.c (priority: 13)
+[ 57% 16388/28737] //external/selinux/libselinux:libselinux clang src/regex.c (priority: 13)
+[ 57% 16389/28737] //external/selinux/libselinux:libselinux clang src/selinux_internal.c (priority: 13)
+[ 57% 16390/28737] //external/selinux/libselinux:libselinux clang src/reject_unknown.c (priority: 13)
+[ 57% 16391/28737] //external/selinux/libselinux:libselinux clang src/sestatus.c (priority: 13)
+[ 57% 16392/28737] //external/selinux/libselinux:libselinux clang src/setenforce.c (priority: 13)
+[ 57% 16393/28737] //external/selinux/libselinux:libselinux clang src/setfilecon.c (priority: 13)
+[ 57% 16394/28737] //external/selinux/libselinux:libselinux clang src/setrans_client.c (priority: 13)
+[ 57% 16395/28737] //external/selinux/libselinux:libselinux clang src/sha1.c (priority: 13)
+[ 57% 16396/28737] //external/selinux/libselinux:libselinux clang src/stringrep.c (priority: 13)
+[ 57% 16397/28737] //system/core/fs_mgr/libsnapshot:libsnapshot protoc android/snapshot/snapshot.proto (priority: 13)
+[ 57% 16398/28737] //external/selinux/libselinux:libselinux clang src/android/android_device.c (priority: 13)
+[ 57% 16399/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_decompress.cpp (priority: 13)
+[ 57% 16400/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_compress.cpp (priority: 13)
+[ 57% 16401/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_format.cpp (priority: 13)
+[ 57% 16402/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_reader.cpp (priority: 13)
+[ 57% 16403/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v2.cpp (priority: 13)
+[ 57% 16404/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v3.cpp (priority: 13)
+[ 57% 16405/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/snapshot_reader.cpp (priority: 13)
+[ 57% 16406/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_base.cpp (priority: 13)
+[ 57% 16407/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v2.cpp (priority: 13)
+[ 57% 16408/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_compress.cpp (priority: 13)
+[ 57% 16409/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_decompress.cpp (priority: 13)
+[ 57% 16410/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_format.cpp (priority: 13)
+[ 57% 16411/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_reader.cpp (priority: 13)
+[ 57% 16412/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v3.cpp (priority: 13)
+[ 57% 16413/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v2.cpp (priority: 13)
+[ 57% 16414/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v3.cpp (priority: 13)
+[ 57% 16415/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_base.cpp (priority: 13)
+[ 57% 16416/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v2.cpp (priority: 13)
+[ 57% 16417/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v3.cpp (priority: 13)
+[ 57% 16418/28737] //system/core/fs_mgr/libsnapshot/flags:libsnapshot_flags_cc_lib cc_aconfig_library (priority: 13)
+[ 57% 16419/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/snapshot_reader.cpp (priority: 13)
+[ 57% 16420/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ capabilities.cpp (priority: 13)
+[ 57% 16421/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ proto/android/snapshot/snapshot.pb.cc (priority: 13)
+[ 57% 16422/28737] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ device_info.cpp (priority: 13)
 == out/error.log
