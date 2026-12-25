@@ -1,8 +1,8 @@
-== Fri Dec 25 09:55:16 UTC 2026 run=51755467671 sha=94bec95dec38f12313e615400797531d33650294
+== Fri Dec 25 09:55:28 UTC 2026 run=51755467671 sha=94bec95dec38f12313e615400797531d33650294
                total        used        free      shared  buff/cache   available
-Mem:           15988         626        6562          30        8799       14984
-Swap:          28671         178       28493
-/dev/root       146G  119G   28G  82% /
+Mem:           15988         653        5262          33       10073       14955
+Swap:          28671         170       28501
+/dev/root       146G  119G   27G  82% /
 == oom/kill messages
 == last 250 lines of build.log
  6109 |   if (t = find_token_in_alist (tok, other_token_alist, 0))
