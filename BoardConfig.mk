@@ -39,6 +39,12 @@ TARGET_NO_BOOTLOADER := true
 TARGET_BOARD_PLATFORM := mt6771
 TARGET_BOARD_PLATFORM_GPU := Mali-G72 MP3
 
+# GPU rendering: the AERA Mali gralloc4 backend is applied as a device patch
+# (patches/bootable_recovery-mali-gralloc4.patch, CI applies it to the pinned
+# AERA-Recovery aera-16.0 tip) and activated at runtime by
+# /system/bin/cph1989-gpu-launch.sh (ro.aera.gpu.* properties) together with
+# the stock /vendor allocator@4.0 service (init.recovery.mt6771.rc).
+
 # Kernel: prebuilt gzip kernel with appended dtb (4.14), boot header v2.
 # The CPH1989 tree keeps its own prebuilt image (prebuilt/kernel) from the
 # android-12.1 branch — same kernel family as the F11's Image.gz-dtb.

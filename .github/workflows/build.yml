@@ -289,6 +289,11 @@ jobs:
           # R/B swap on RGBX panels), never reads the framebuffer back, and
           # rotates landscape frames onto the physical panel.
           apply_one "$DEV/patches/bootable_recovery-fast-frame-present.patch" bootable/recovery
+          # Stock Mali gralloc4 backend: EGL driver + mapper blob dlopen'd
+          # in-process from the fstab-mounted /vendor, AHardwareBuffer render
+          # targets through the stock allocator@4.0 service, present via the
+          # same fbdev blit (GPU composition, CPU final copy).
+          apply_one "$DEV/patches/bootable_recovery-mali-gralloc4.patch" bootable/recovery
           # Cap the engine loop at 60 Hz: the UI renders on the CPU, and the
           # 2 ms wakeups tuned for a 120 Hz Adreno device only burn CPU here.
           apply_one "$DEV/patches/bootable_recovery-60hz-frame-cap.patch" bootable/recovery
